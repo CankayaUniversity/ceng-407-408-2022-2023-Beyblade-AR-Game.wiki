@@ -14,9 +14,6 @@ TEAM MEMBERS
 
 [Erce Altun](https://github.com/ercealtun) - 201811005
 
-[ Ad](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/_new?wiki%5Bname%5D=_Footer)
-
 CONTENTS
-[Project Work Plan]
-https://docs.google.com/spreadsheets/d/1F9G8BmoTdLGewfbCkq3wQAJNknUVJ0pj/edit?usp=sharing&ouid=105997685064603446906&rtpof=true&sd=true)
+[Project Work Plan](https://docs.google.com/spreadsheets/d/1F9G8BmoTdLGewfbCkq3wQAJNknUVJ0pj/edit?usp=sharing&ouid=105997685064603446906&rtpof=true&sd=true)
 

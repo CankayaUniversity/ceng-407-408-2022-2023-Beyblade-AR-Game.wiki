@@ -1,9 +1,9 @@
 Welcome to the ceng-407-408-2022-2023-Beyblade-AR-Game wiki! 🌐
 
-# ADVISOR
+# Advisor
 [Dr. Serdar Arslan](https://github.com/serdarslan/)
 
-# TEAM MEMBERS
+# Team Members
 [Doğa Düzgöl](https://github.com/DogaDuzgol) - 201911404
 
 [Ahmet Faruk İloğlu](https://github.com/Ahmetiloglu) - 201811036
@@ -14,6 +14,6 @@ Welcome to the ceng-407-408-2022-2023-Beyblade-AR-Game wiki! 🌐
 
 [Erce Altun](https://github.com/ercealtun) - 201811005
 
-# CONTENTS
+# Contents
 [Project Work Plan](https://docs.google.com/spreadsheets/d/1F9G8BmoTdLGewfbCkq3wQAJNknUVJ0pj/edit?usp=sharing&ouid=105997685064603446906&rtpof=true&sd=true)
 

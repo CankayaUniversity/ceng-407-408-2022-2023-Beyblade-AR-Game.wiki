@@ -4,15 +4,15 @@ ADVISOR
 [Dr. Serdar Arslan](https://github.com/serdarslan/)
 
 TEAM MEMBERS
-[Doğa Düzgöl] (https://github.com/DogaDuzgol) - 201911404
+[Doğa Düzgöl](https://github.com/DogaDuzgol) - 201911404
 
-[Ahmet Faruk İloğlu] (https://github.com/Ahmetiloglu) - 201811036
+[Ahmet Faruk İloğlu](https://github.com/Ahmetiloglu) - 201811036
 
-[Ayşe Öztan] (https://github.com/ayseoztan-99) - 201811049
+[Ayşe Öztan](https://github.com/ayseoztan-99) - 201811049
 
-[Egemen Cengiz] (https://github.com/cengiss) - 201811016
+[Egemen Cengiz](https://github.com/cengiss) - 201811016
 
-[Erce Altun] (https://github.com/ercealtun) - 201811005
+[Erce Altun](https://github.com/ercealtun) - 201811005
 
 [ Ad](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/_new?wiki%5Bname%5D=_Footer)
 

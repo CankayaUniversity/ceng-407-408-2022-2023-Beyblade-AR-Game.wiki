@@ -4,16 +4,16 @@
 ▫️ [Dr. Serdar Arslan](https://github.com/serdarslan/)
 
 # Team Members
-[Doğa Düzgöl](https://github.com/DogaDuzgol) - 201911404
+▫️ [Doğa Düzgöl](https://github.com/DogaDuzgol) - 201911404
 
-[Ahmet Faruk İloğlu](https://github.com/Ahmetiloglu) - 201811036
+▫️ [Ahmet Faruk İloğlu](https://github.com/Ahmetiloglu) - 201811036
 
-[Ayşe Öztan](https://github.com/ayseoztan-99) - 201811049
+▫️ [Ayşe Öztan](https://github.com/ayseoztan-99) - 201811049
 
-[Egemen Cengiz](https://github.com/cengiss) - 201811016
+▫️ [Egemen Cengiz](https://github.com/cengiss) - 201811016
 
-[Erce Altun](https://github.com/ercealtun) - 201811005
+▫️ [Erce Altun](https://github.com/ercealtun) - 201811005
 
 # Contents
-[Project Work Plan](https://docs.google.com/spreadsheets/d/1F9G8BmoTdLGewfbCkq3wQAJNknUVJ0pj/edit?usp=sharing&ouid=105997685064603446906&rtpof=true&sd=true)
+▫️ [Project Work Plan](https://docs.google.com/spreadsheets/d/1F9G8BmoTdLGewfbCkq3wQAJNknUVJ0pj/edit?usp=sharing&ouid=105997685064603446906&rtpof=true&sd=true)
 

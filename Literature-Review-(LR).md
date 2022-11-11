@@ -24,7 +24,7 @@ Department of Computer Engineering, Çankaya University
   - [Unity Assets](#Unity-Assets)
   - [Unity Physics](#Unity-Physics)
   - [Unity Scripting](#Unity-Scripting)
-    - [Why are we using C# for scripting in our project?](#Why-are-we-using-C#-for-scripting-in-our-project)
+    - [Why are we using C# for scripting in our project?](#Why-are-we-using-C-for-scripting-in-our-project)
   - [Unity Animations](#Unity-Animations)
 - [What is Augmented Reality (AR)?](#What-is-Augmented-Reality-(AR))
   - [History of AR](#History-of-AR)

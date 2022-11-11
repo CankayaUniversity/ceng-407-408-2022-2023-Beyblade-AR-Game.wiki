@@ -343,7 +343,7 @@ Ad Hoc methods are expert systems, where a set of principles that will be used t
 
 ![image](https://user-images.githubusercontent.com/57298922/201387804-2acac5b3-f800-4e73-ae5d-bbcf984109d6.png)
 
-### AR, AI, and Games Relation
+### AR & AI & Games Relation
 AI algorithms may be used by AR developers to deliver features like improved interaction with the actual environment.
 
 Artificial intelligence (AI) techniques like machine learning and deep learning are ideal for AR settings because:

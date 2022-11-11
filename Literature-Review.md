@@ -90,3 +90,78 @@ Photon Unity Networking is the abbreviation for PUN. It enables gamers and game 
 
 PUN connects to a dedicated server that provides player rooms, matchmaking, and in-room communication at all times. Multiple servers are used by Photon Unity Networking in the background: While several "Game Servers" control the actual rooms, a "Master Server" keeps track of all the rooms and match players (matches).
 
+## Installing Photon Engine and Connecting to Unity Game Engine
+The first step is to sign up and sign in to a free Photon Unity (PUN) account. The PUN Wizard opens when you import the PUN into a new project. Alternatively, you can open it from the Window > Photon Unity Networking menu.
+
+![image](https://user-images.githubusercontent.com/57298922/201359019-d50a734a-0005-40ce-9f72-a1f07dbd41c3.png)
+
+Next, we connect to the client by writing the code "PhotonNetwork.ConnectUsingSettings()". Then we make the server settings. [7]
+
+Server settings are where user rooms configure the way matches and players connect. Users have the option to connect to regional servers, AppId, and game version from this window.
+
+![image](https://user-images.githubusercontent.com/57298922/201359335-4c5097ae-73d0-40a1-af1c-87018eba1e71.png)
+
+## Multiplayer
+There are certain methods used to develop multiplayer games. Thanks to the "Netcode" released by Unity in recent months, it is no longer necessary to spend a lot of time on low-level protocols and network frameworks. But at the moment Netcode is a network library that is not meant to be used for massive multiplayer game designs. It is mostly suitable for 2-8 player game designs. In addition, this library contains debugging tools to fix bugs faster.
+
+All of your project's netcode-related settings are contained in the NetworkManager, which is a necessary Netcode for GameObjects (Netcode) component. NetworkManager has very useful features. Below are some of them.
+
+**Protocol Version:**  Set this value to help distinguish between builds when the most current build has new assets that could cause issues with older builds connecting.
+
+**Tick Rate:**  This value controls the network tick update rate.
+
+**Connection Approval:** This enables connection approval when this is checked and the NetworkManager.ConnectionApprovalCallback is assigned.
+
+**LogLevel:**  Sets the network logging level
+
+**PlayerPrefab:**  When a prefab is assigned, the prefab will be instantiated as the player object and assigned to the newly connected and authorized client. [7]
+
+This and all other NetworkManager features work together with Netcode. In order to download Netcode and add it to our project, it is necessary to download Unity versions that support Netcode. These are Unity 2020.3, 2021.1, 2021.2, and 2021.3 LTS. In addition, Netcode supports Windows, MacOS and Linux, iOS, and Android platforms. But Netcode does not support the WebGL platform because it does not allow access to IP Sockets. [8]
+
+## Unity
+Unity is a cross-platform game engine and integrated development environment (IDE) for creating interactive media, usually video games and simulations, by Unity Technologies. Unity was first announced and released as a game engine for Mac OS X at Apple Inc.'s Worldwide Developers Conference in June 2005. The engine has since been gradually expanded to support a variety of desktop, mobile, console, and virtual reality platforms. As CEO David Helgason puts it, Unity is "a toolset for building games and the technology that runs the graphics, sound, physics, interactions, and networks." [9]
+
+## Unity Assets
+An asset is any item in a Unity project that is used to build a game or application. Assets can represent visual or audio elements in the project, such as 3D models, textures, motion graphics, sound effects, or music. Assets can also represent more abstract elements such as color gradients, animation masks, or arbitrary text or numeric data for any use.
+
+An asset can come from a file created outside of Unity, such as a 3D Model, audio file, or image. Some asset types can also be created in Unity Editor. Through the Unity Asset Store, creators can create user-generated assets and market them to other video game developers. [10]
+
+## Unity Physics
+Unity physics can be simulated to ensure that objects in a Unity project accelerate and respond appropriately to collisions, gravity, and other forces. In Unity, one can choose from a variety of physics engine implementations, including 3D, 2D, object-oriented, and data-oriented options, depending on the needs of the project. [11]
+
+## Unity Scripting
+
+Unity provides three programming languages to its developers: Boo, C#, and Unity JavaScript (commonly referred to as UnityScript). The developers should be able to implement the same content regardless of their preferred language using any one of these scripting languages. [9]
+
+## Why are we using C# for scripting in on our project?
+C# is the more popular programming language than the other 2 languages used to create games in the Unity game engine. The C# scripts that power Unity and control every function of the engine are stored in code files. Scripts are still the best way to add unique interactions and actions to a game environment, despite the fact that many new tools now exist that enable developers to create games without them. Since C# can be implemented more easily and more effectively with an object-oriented program, we decided to script our game with C#. [12]
+
+## Unity Animations
+Animation features in Unity include retargetable animations, complete runtime control over animation weights, event calling from within the animation playback, complex state machine hierarchies and transitions, blend shapes for facial animations, and many more. In addition, the Animator widget in Unity contains elements that we choose the order of the animations and how, where, and when they play. [13]
+
+![image](https://user-images.githubusercontent.com/57298922/201360253-a9c829bd-8c7e-4ead-9d7e-c301049d6b9a.png)
+
+## What is Augmented Reality (AR)?
+Augmented reality (AR) is an enhanced version of the real physical world that is achieved through the use of digital visual elements, sound, or other sensory stimuli and delivered via technology.
+
+One of the main objectives of augmented reality is to draw attention to specific physical world characteristics, understand these characteristics better, and derive clever and approachable insights that may be used in practical contexts. [14]
+
+Augmented reality has started to be used in many fields such as education, security, defense, medicine, game development, and decoration.
+
+## History of AR
+- 1968: Ivan Sutherland invents the head-mounted display and positions it as a window into a virtual world.
+- 1975: Myron Krueger creates Videoplace to allow users to interact with virtual objects.
+- 1980: Steve Mann creates the first wearable computer, a computer vision system with text and graphical overlays on a photographically mediated scene.
+- 1987: Douglas George and Robert Morris create a working prototype of an astronomical telescope-based "heads-up display" system (a precursor concept to augmented reality) which superimposed in the telescope eyepiece, over the actual sky images, multi-intensity star, and celestial body images, and other relevant information.
+- 1990: The term augmented reality is attributed to Thomas P. Caudell, a former Boeing researcher.
+- 1992: Louis Rosenberg developed one of the first functioning AR systems, called Virtual Fixtures, at the United States Air Force Research Laboratory—Armstrong, that demonstrated benefit to human perception
+- 1999: Frank Delgado, Mike Abernathy et al. report successful flight test of LandForm software video map overlay from a helicopter at Army Yuma Proving Ground overlaying video with runways, taxiways, roads, and road names.
+- 2000: ARToolKit, an open-source SDK, was developed by a Japanese scientist Hirokazu Kato.
+- 2004: Outdoor helmet-mounted AR system demonstrated by Trimble Navigation and the Human Interface Technology Laboratory (HIT lab)
+- 2008: Wikitude AR Travel Guide launches on 20 Oct 2008 with the G1 Android phone.
+- 2009: ARToolkit was ported to Adobe Flash (FLARToolkit) by Saqoosha, bringing augmented reality to the web browser.
+- 2015: Microsoft announces Windows Holographic and the HoloLens augmented reality headset. The headset utilizes various sensors and a processing unit to blend high-definition "holograms" with the real world.
+- 2016: Niantic released Pokémon Go for iOS and Android in July 2016. The game quickly became one of the most popular smartphone applications and in turn spikes the popularity of augmented reality games.
+- 2019: Microsoft announces HoloLens 2 with significant improvements in terms of field of view and ergonomics.[34]
+
+

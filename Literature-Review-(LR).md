@@ -325,7 +325,7 @@ Video game responsiveness and adaptability are referred to as artificial intelli
 #### Techniques and Terms for AI in Games
 Most games employ extremely basic AI strategies, some of which, from an academic perspective, wouldn't even be called AI in the first place. Because of how easy they are to use and how powerful they are structurally, finite state machines (FSMs) are the time favourite of game AI and are employed in every computer game. Due to their inherent simplicity, decision trees may also be seen in a lot of video games. These trees, however, are frequently concealed by implementations made up of nested if/else clauses. The constrained and hurried game production timelines are mostly to blame for the employment of such tactics [29]. Here are some in-depth explanations of game AI terminology and techniques: 
 
-**1.NPC Control:**
+**1. NPC Control:**
 **a. Agents:** An agent is a type of object that has the ability to gather information about its surroundings and base decisions on it in order to accomplish a goal. An agent in a video game frequently depicts a non-player character (NPC), but it can also stand in for a more complex system, such a rival in a strategy game.
 
 **b. States:** An agent's location's environment can be described as being in a particular state. When an agent (or the player) takes an action, the state may change. The set of potential states for an agent is referred to as its state space. This is a crucial principle because the main goal of the majority of AI techniques is to browse or explore the state space in order to choose the optimal course of action given the current circumstances. Thus, the type of AI techniques that can be applied is influenced by the state space's properties.

@@ -43,7 +43,7 @@ Nov 11, 2022
     - [Applications of AI](#Applications-of-AI)
     - [AI in Gaming](#AI-in-Gaming)
         - [Techniques and Terms for AI In Games](#Techniques-and-Terms-for-AI-in-Games)
-    - [AR, AI, and Games Relation](#AR, AI, and Games Relation)
+    - [AR, AI, and Games Relation](#AR,-AI,-and-Games-Relation)
 - [Conclusion](#Conclusion)
 - [References](#References)
 

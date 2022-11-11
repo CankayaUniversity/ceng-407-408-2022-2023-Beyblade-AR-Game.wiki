@@ -66,3 +66,4 @@ Beyblade 1999 is a nostalgic strategy game where you fight as if you are fightin
 ## Beyblade Game
 Beyblade is a spinning top toy line released in Japan in July 1999. Both the toys and their names were inspired by Beigoma, a traditional spinning top. The toy series was introduced in 1999 with a manga series of the same name, and it has become one of the greatest joys of a generation. We will bring this nostalgic toy, which has become the indispensable toy of the children of the 2000s, to life in its most technological way. [1]
 
+![image](https://user-images.githubusercontent.com/57298922/201356728-44261f1e-69c8-499a-bca5-659f21025cc6.png)

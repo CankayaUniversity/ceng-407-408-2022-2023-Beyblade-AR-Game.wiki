@@ -11,7 +11,7 @@ Nov 11, 2022
 - [Abstract](#Abstract)
 - [Introduction](#Introduction)
 - [Beyblade Game](#Beyblade-Game)
-- [What is a Game Engine?](#What-is-a-Game-Engine?)
+- [What is a Game Engine?](#what-is-a-game-engine?)
   - [What Features Should Game Engines Include?](#What-Features-Should-Game-Engines-Include?)
 - [Photon Unity Networking (PUN)](#Photon-Unity-Networking-(PUN)])
   - [Installing Photon Engine and Connecting to Unity Game Engine](#Installing-Photon-Engine-and-Connecting-to-Unity-Game-Engine)

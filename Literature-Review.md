@@ -12,42 +12,40 @@ Nov 11, 2022
 - [Introduction](#Introduction)
 - [Beyblade Game](#Beyblade-Game)
 - [What is a Game Engine?](#What-is-a-Game-Engine?)
-  - [What Features Should Game Engines Include?](#What Features Should Game Engines Include?)
-- [Photon Unity Networking (PUN)](#)
-  - [Installing Photon Engine and Connecting to Unity Game Engine](#)
-- [Multiplayer](#)
-- [Unity]()
-  - [Unity Assets](#)
-  - [Unity Physics](#)
-  - [Unity Scripting](#)
-    - [Why are we using C# for scripting in our project?](#)
-  - [Unity Animations](#)
-- [What is Augmented Reality (AR)?](#)
-  - [History of AR](#)
-  - [Examples of AR](#)
-  - [What is Virtual Reality (VR)?](#)
-  - [Virtual Reality (VR) Vs Augmented Reality (AR)?](#)
-  - [Advantages and Disadvantages of AR](#)
-    - [Advantages of AR](#)
-    - [Disadvantages of AR](#)
-  - [ARKit](#)
-  - [ARCore](#)
-  - [ARKit vs ARCore](#)
-  - [ARToolKit](#)
-    - [The History of ARToolKit](#)
-    - [How ARToolKit Works](#)
-    - [Advantages of ARToolKit](#)
-  - [How Pattern Can Be Track?](#)
-  - [How Trackable Image Pattern Process?](#)
- - [What is Artificial Intelligence (AI)?](#)
-    - [Applications of AI](#)
-    - [AI in Gaming](#)
-        - [Techniques and Terms for AI In Games](#)
-        - [Npc Control](#)
-        - [Ad Hoc Behavior Authoring](#)
-    - [AR, AI, and Games Relation](#)
-- [Conclusion](#)
-- [References](#)
+  - [What Features Should Game Engines Include?](#What-Features-Should-Game-Engines-Include?)
+- [Photon Unity Networking (PUN)](#Photon-Unity-Networking-(PUN)])
+  - [Installing Photon Engine and Connecting to Unity Game Engine](#Installing-Photon-Engine-and-Connecting-to-Unity-Game-Engine)
+- [Multiplayer](#Multiplayer)
+- [Unity](Unity)
+  - [Unity Assets](#Unity-Assets)
+  - [Unity Physics](#Unity-Physics)
+  - [Unity Scripting](#Unity-Scripting)
+    - [Why are we using C# for scripting in our project?](#Why-are-we-using-C#-for-scripting-in-our-project?)
+  - [Unity Animations](#Unity-Animations)
+- [What is Augmented Reality (AR)?](#What-is-Augmented-Reality-(AR)?)
+  - [History of AR](#History-of-AR)
+  - [Examples of AR](#Examples-of-AR)
+  - [What is Virtual Reality (VR)?](#What-is-Virtual-Reality-(VR)?)
+  - [Virtual Reality (VR) vs Augmented Reality (AR)?](#Virtual-Reality-(VR)-vs-Augmented-Reality-(AR)?)
+  - [Advantages and Disadvantages of AR](#Advantages-and-Disadvantages-of-AR)
+    - [Advantages of AR](#Advantages-of-AR)
+    - [Disadvantages of AR](#Disadvantages-of-AR)
+  - [ARKit](#ARKit)
+  - [ARCore](#ARCore)
+  - [ARKit vs ARCore](#ARKit-vs-ARCore)
+  - [ARToolKit](#ARToolKit)
+    - [The History of ARToolKit](#The-History-of-ARToolKit)
+    - [How ARToolKit Works](#How-ARToolKit-Works)
+    - [Advantages of ARToolKit](#Advantages-of-ARToolKit)
+  - [How Pattern Can Be Track?](#How-Pattern-Can-Be-Track?)
+  - [How Trackable Image Pattern Process?](#How-Trackable-Image-Pattern-Process?)
+ - [What is Artificial Intelligence (AI)?](#What-is-Artificial-Intelligence-(AI)?)
+    - [Applications of AI](#Applications-of-AI)
+    - [AI in Gaming](#AI-in-Gaming)
+        - [Techniques and Terms for AI In Games](#Techniques-and-Terms-for-AI-in-Games)
+    - [AR, AI, and Games Relation](#AR, AI, and Games Relation)
+- [Conclusion](#Conclusion)
+- [References](#References)
 
 ## Abstract
 *[EN]* - Today, everyone knows that video games are one of the most loved entertainment industries in the world. As the game development field has grown, the expectations of gamers from the story and gameplay in the games have increased. In addition, since children are introduced to technology at an early age, the mobile game industry has developed itself tremendously. In the 80s and before, children used to go out to the streets and play with their stone toys. Over time, the toys derived from these tools gave way to Beyblade-type toys in the 2000s. Finally, all new-time children are officially in the game culture by playing digital games. In the past, children could not play alone when they did not have friends, now it is not even possible for children to be bored thanks to artificial intelligence. Artificial intelligence has been integrated into competitors and similar actors in the game in order to increase the enjoyment of the users in solo games, making the game more enjoyable. Thus, the players began to feel as if they were playing the game they were playing, not against artificial intelligence, but against a real player. Afterwards, in the near decade, augmented reality came into our lives and enabled technology to get out of abstraction and take a 3D concrete view. AR is now used in every part of our lives in the field of play, health, education, and entertainment. In this article, we explore the vast computer science literature to evaluate how artificial intelligence and augmented reality work in a vintage Beyblade game. By quoting from articles that address the topic, we will examine it in depth.
@@ -190,7 +188,7 @@ To resolve this problem and defeat the adversaries, the Wizards of the world mus
 ### What is Virtual Reality (VR)?
 Virtual reality (VR) is an artificial digital environment that completely replaces the real environment or "real world". Participants can navigate the virtual world. Thanks to VR technology, the user is in the virtual environment, the user can see, access, capture, and reshape this environment not only from a single angle but also from many different angles. Today, VR technology is used in many areas such as entertainment, automotive, education, health, tourism, and military. [15][16]
 
-### Virtual Reality (VR) Vs Augmented Reality (AR)?
+### Virtual Reality (VR) vs Augmented Reality (AR)?
 Augmented reality combines the existing real-world environment with a virtual world. Smartphones or tablets can be used for AR. The user directs the camera of this device to a point. Virtual reality puts the users in a completely virtual environment. Eye-covering headsets and headphones are used for VR. AR immerses the user partially in the action, while VR completely immerses the user in the action.
 
 ### Advantages and Disadvantages of AR 
@@ -320,7 +318,7 @@ Video game responsiveness and adaptability are referred to as artificial intelli
 
 **3. Improving the Overall Gaming Experience:** Modern gamers pay close attention to how colorful and dynamic the game is in every manner. AI has the capacity to play a significant role in elevating the game experience through ongoing scenario optimization.[28]
 
-#### Techniques and Terms for AI In Games
+#### Techniques and Terms for AI in Games
 Most games employ extremely basic AI strategies, some of which, from an academic perspective, wouldn't even be called AI in the first place. Because of how easy they are to use and how powerful they are structurally, finite state machines (FSMs) are the time favourite of game AI and are employed in every computer game. Due to their inherent simplicity, decision trees may also be seen in a lot of video games. These trees, however, are frequently concealed by implementations made up of nested if/else clauses. The constrained and hurried game production timelines are mostly to blame for the employment of such tactics [29]. Here are some in-depth explanations of game AI terminology and techniques: 
 
 **1.NPC Control:**

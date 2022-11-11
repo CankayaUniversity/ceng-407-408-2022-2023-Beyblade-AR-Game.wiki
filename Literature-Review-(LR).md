@@ -357,6 +357,7 @@ Artificial intelligence (AI) techniques like machine learning and deep learning 
 Based on the information above, we can conclude that artificial intelligence is also very helpful for augmented reality games because these games use virtual assets that are superimposed over the real world, necessitating the use of artificial intelligence to detect and react to changes in the real world. One cannot presume a constant world that is only susceptible to the player's in-game choices. The aforementioned justifications for artificial intelligence in games and its applications also apply to augmented reality games. [32]
 
 ## Conclusion
+In summary, in an environment where the game industry is growing, it is inevitable that AR games will also be popular. AR-style games add more realism to games and draw users more in. For example, thanks to Pokemon GO, people have found the experience of reliving their childhood feelings thanks to AR game. Based on this idea, we redesigned the Beyblade game with AR technology and aimed to make it a game closer to a more realistic player experience with AI. In light of all this, our research focuses on AR Beyblade with AI to achieve the team purpose or desired results.
 
 ## References
 [1]https://en.wikipedia.org/wiki/Beyblade

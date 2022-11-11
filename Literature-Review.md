@@ -13,8 +13,8 @@ Nov 11, 2022
 - [Beyblade Game]()
 - [What is a Game Engine?]()
   - [What Features Should Game Engines Include?]()
-- [Photon Unity Networking(Pun)]()
-  - [Installing Photon Engine snd Connecting to Unity Game Engine]()
+- [Photon Unity Networking(PUN)]()
+  - [Installing Photon Engine and Connecting to Unity Game Engine]()
 - [Multiplayer]()
 - [Unity]()
   - [Unity Assets]()
@@ -85,7 +85,7 @@ Some Popular Game Engines:
 - Godot
 - Cocos2d [4]
 
-## Photon Unity Networking (Pun)
+## Photon Unity Networking (PUN)
 Photon Unity Networking is the abbreviation for PUN. It enables gamers and game developers to quickly integrate Photon with the Unity framework. By doing this, you can create the foundations for a network that works and for servers that operate quickly. PUN is an excellent and quick way to transfer servers, rooms, and other features that make games operate smoothly in addition to real-time.  
 
 PUN connects to a dedicated server that provides player rooms, matchmaking, and in-room communication at all times. Multiple servers are used by Photon Unity Networking in the background: While several "Game Servers" control the actual rooms, a "Master Server" keeps track of all the rooms and match players (matches).

@@ -43,7 +43,7 @@ Nov 11, 2022
     - [Applications of AI](#Applications-of-AI)
     - [AI in Gaming](#AI-in-Gaming)
         - [Techniques and Terms for AI In Games](#Techniques-and-Terms-for-AI-in-Games)
-    - [AR & AI & Games Relation](#AR-&-AI-&-Games-Relation)
+    - [AR & AI & Games Relation](#AR,-AI,-and-Games-Relation)
 - [Conclusion](#Conclusion)
 - [References](#References)
 
@@ -66,7 +66,7 @@ Beyblade is a spinning top toy line released in Japan in July 1999. Both the toy
 
 ![image](https://user-images.githubusercontent.com/57298922/201356728-44261f1e-69c8-499a-bca5-659f21025cc6.png)
 
-## What is A Game Engine?
+## What is a Game Engine?
 For the creation of games and multimedia material, game engines are sophisticated and multifaceted tools. Game engines should support a wide range of game development tasks, rendering, physics, audio, animation, artificial intelligence, and UI design. A game engine's primary objective is to abstract typical video game characteristics, enabling the reuse of code and game assets across many titles. [2]
 
 ### What Features Should Game Engines Include?
@@ -343,7 +343,7 @@ Ad Hoc methods are expert systems, where a set of principles that will be used t
 
 ![image](https://user-images.githubusercontent.com/57298922/201387804-2acac5b3-f800-4e73-ae5d-bbcf984109d6.png)
 
-### AR & AI & Games Relation
+### AR, AI, and Games Relation
 AI algorithms may be used by AR developers to deliver features like improved interaction with the actual environment.
 
 Artificial intelligence (AI) techniques like machine learning and deep learning are ideal for AR settings because:

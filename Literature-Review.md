@@ -67,3 +67,24 @@ Beyblade 1999 is a nostalgic strategy game where you fight as if you are fightin
 Beyblade is a spinning top toy line released in Japan in July 1999. Both the toys and their names were inspired by Beigoma, a traditional spinning top. The toy series was introduced in 1999 with a manga series of the same name, and it has become one of the greatest joys of a generation. We will bring this nostalgic toy, which has become the indispensable toy of the children of the 2000s, to life in its most technological way. [1]
 
 ![image](https://user-images.githubusercontent.com/57298922/201356728-44261f1e-69c8-499a-bca5-659f21025cc6.png)
+
+## What is A Game Engine?
+For the creation of games and multimedia material, game engines are sophisticated and multifaceted tools. Game engines should support a wide range of game development tasks, rendering, physics, audio, animation, artificial intelligence, and UI design. A game engine's primary objective is to abstract typical video game characteristics, enabling the reuse of code and game assets across many titles. [2]
+
+## What Features Should Game Engines Include?
+A game engine should have the following functions:  
+A rendering engine, for 2D or 3D graphics, Input handling (for keyboard & mouse, touch devices or other hardware, etc.), Game loop (the internal routine than recalculates game events every frame), A physics engine, with collision detection and response, sound, A scene graph (which manages graphical elements and their relationships on the screen), Animation (for 2D sprites or 3D models), Memory management. Scripting, artificial intelligence, networking, streaming, localization support, and multi-platform publication are examples of additional features. [3]
+
+Some Popular Game Engines:
+- Unreal Engine 
+- Unity 
+- Amazon Lumberyard
+- CryEngine 
+- GameMaker: Studio
+- Godot
+- Cocos2d [4]
+
+## Photon Unity Networking (Pun)
+Photon Unity Networking is the abbreviation for PUN. It enables gamers and game developers to quickly integrate Photon with the Unity framework. By doing this, you can create the foundations for a network that works and for servers that operate quickly. PUN is an excellent and quick way to transfer servers, rooms, and other features that make games operate smoothly in addition to real-time.  
+PUN connects to a dedicated server that provides player rooms, matchmaking, and in-room communication at all times. Multiple servers are used by Photon Unity Networking in the background: While several "Game Servers" control the actual rooms, a "Master Server" keeps track of all the rooms and match players (matches).
+

@@ -43,7 +43,7 @@ Department of Computer Engineering, Çankaya University
     - [Advantages of ARToolKit](#Advantages-of-ARToolKit)
   - [How Pattern Can Be Track?](#How-Pattern-Can-Be-Track?)
   - [How Trackable Image Pattern Process?](#How-Trackable-Image-Pattern-Process)
- - [What is Artificial Intelligence (AI)?](#What-is-Artificial-Intelligence-(AI))
+ - [What is Artificial Intelligence (AI)?](#What-is-Artificial-Intelligence-AI)
     - [Applications of AI](#Applications-of-AI)
     - [AI in Gaming](#AI-in-Gaming)
         - [Techniques and Terms for AI In Games](#Techniques-and-Terms-for-AI-in-Games)

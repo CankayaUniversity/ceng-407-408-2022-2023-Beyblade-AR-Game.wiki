@@ -42,38 +42,18 @@ Some Popular Game Engines:
 - Godot
 - Cocos2d [4]
 
-## Photon Unity Networking (PUN)
-Photon Unity Networking is the abbreviation for PUN. It enables gamers and game developers to quickly integrate Photon with the Unity framework. By doing this, you can create the foundations for a network that works and for servers that operate quickly. PUN is an excellent and quick way to transfer servers, rooms, and other features that make games operate smoothly in addition to real-time.  
+***Top Game Engines 2022 Comparison Table***
 
-PUN connects to a dedicated server that provides player rooms, matchmaking, and in-room communication at all times. Multiple servers are used by Photon Unity Networking in the background: While several "Game Servers" control the actual rooms, a "Master Server" keeps track of all the rooms and match players (matches).
+| Engine | Installation & Ownership | 2D/3D | Ease of Use | Integration & Compatibility | VR Support | Customer Support |
+| --- | --- | --- | --- | --- | --- | --- |
+| Unreal Engine | *** | Both | *** | ****** | Yes | *** |
+| Amazon Lumberyard | *** | 3D Only | ***** | *** | Yes | *** |
+| CryENGINE | *** | Both | *** | ****** | Yes | *** |
+| Unity | *** | Both | *** | ***** | Yes | *** |
+| GameMaker: Studio | ****** | 2D Only | ***** | *** | No | *** |
+| Godot | ***** | Both | ***** | *** | No | ***** |
+| Cocos2d | ***** | 2D Only | ***** | *** | No | *** |
 
-### Installing Photon Engine and Connecting to Unity Game Engine
-The first step is to sign up and sign in to a free Photon Unity (PUN) account. The PUN Wizard opens when you import the PUN into a new project. Alternatively, you can open it from the Window > Photon Unity Networking menu.
-
-![image](https://user-images.githubusercontent.com/57298922/201359019-d50a734a-0005-40ce-9f72-a1f07dbd41c3.png)
-
-Next, we connect to the client by writing the code "PhotonNetwork.ConnectUsingSettings()". Then we make the server settings. [7]
-
-Server settings are where user rooms configure the way matches and players connect. Users have the option to connect to regional servers, AppId, and game version from this window.
-
-![image](https://user-images.githubusercontent.com/57298922/201359335-4c5097ae-73d0-40a1-af1c-87018eba1e71.png)
-
-## Multiplayer
-There are certain methods used to develop multiplayer games. Thanks to the "Netcode" released by Unity in recent months, it is no longer necessary to spend a lot of time on low-level protocols and network frameworks. But at the moment Netcode is a network library that is not meant to be used for massive multiplayer game designs. It is mostly suitable for 2-8 player game designs. In addition, this library contains debugging tools to fix bugs faster.
-
-All of your project's netcode-related settings are contained in the NetworkManager, which is a necessary Netcode for GameObjects (Netcode) component. NetworkManager has very useful features. Below are some of them.
-
-**Protocol Version:**  Set this value to help distinguish between builds when the most current build has new assets that could cause issues with older builds connecting.
-
-**Tick Rate:**  This value controls the network tick update rate.
-
-**Connection Approval:** This enables connection approval when this is checked and the NetworkManager.ConnectionApprovalCallback is assigned.
-
-**LogLevel:**  Sets the network logging level
-
-**PlayerPrefab:**  When a prefab is assigned, the prefab will be instantiated as the player object and assigned to the newly connected and authorized client. [7]
-
-This and all other NetworkManager features work together with Netcode. In order to download Netcode and add it to our project, it is necessary to download Unity versions that support Netcode. These are Unity 2020.3, 2021.1, 2021.2, and 2021.3 LTS. In addition, Netcode supports Windows, MacOS and Linux, iOS, and Android platforms. But Netcode does not support the WebGL platform because it does not allow access to IP Sockets. [8]
 
 ## Unity
 Unity is a cross-platform game engine and integrated development environment (IDE) for creating interactive media, usually video games and simulations, by Unity Technologies. Unity was first announced and released as a game engine for Mac OS X at Apple Inc.'s Worldwide Developers Conference in June 2005. The engine has since been gradually expanded to support a variety of desktop, mobile, console, and virtual reality platforms. As CEO David Helgason puts it, Unity is "a toolset for building games and the technology that runs the graphics, sound, physics, interactions, and networks." [9]
@@ -97,6 +77,39 @@ C# is the more popular programming language than the other 2 languages used to c
 Animation features in Unity include retargetable animations, complete runtime control over animation weights, event calling from within the animation playback, complex state machine hierarchies and transitions, blend shapes for facial animations, and many more. In addition, the Animator widget in Unity contains elements that we choose the order of the animations and how, where, and when they play. [13]
 
 ![image](https://user-images.githubusercontent.com/57298922/201360253-a9c829bd-8c7e-4ead-9d7e-c301049d6b9a.png)
+
+### Photon Unity Networking (PUN)
+Photon Unity Networking is the abbreviation for PUN. It enables gamers and game developers to quickly integrate Photon with the Unity framework. By doing this, you can create the foundations for a network that works and for servers that operate quickly. PUN is an excellent and quick way to transfer servers, rooms, and other features that make games operate smoothly in addition to real-time.  
+
+PUN connects to a dedicated server that provides player rooms, matchmaking, and in-room communication at all times. Multiple servers are used by Photon Unity Networking in the background: While several "Game Servers" control the actual rooms, a "Master Server" keeps track of all the rooms and match players (matches).
+
+### Installing Photon Engine and Connecting to Unity Game Engine
+The first step is to sign up and sign in to a free Photon Unity (PUN) account. The PUN Wizard opens when you import the PUN into a new project. Alternatively, you can open it from the Window > Photon Unity Networking menu.
+
+![image](https://user-images.githubusercontent.com/57298922/201359019-d50a734a-0005-40ce-9f72-a1f07dbd41c3.png)
+
+Next, we connect to the client by writing the code "PhotonNetwork.ConnectUsingSettings()". Then we make the server settings. [7]
+
+Server settings are where user rooms configure the way matches and players connect. Users have the option to connect to regional servers, AppId, and game version from this window.
+
+![image](https://user-images.githubusercontent.com/57298922/201359335-4c5097ae-73d0-40a1-af1c-87018eba1e71.png)
+
+### Multiplayer
+There are certain methods used to develop multiplayer games. Thanks to the "Netcode" released by Unity in recent months, it is no longer necessary to spend a lot of time on low-level protocols and network frameworks. But at the moment Netcode is a network library that is not meant to be used for massive multiplayer game designs. It is mostly suitable for 2-8 player game designs. In addition, this library contains debugging tools to fix bugs faster.
+
+All of your project's netcode-related settings are contained in the NetworkManager, which is a necessary Netcode for GameObjects (Netcode) component. NetworkManager has very useful features. Below are some of them.
+
+**Protocol Version:**  Set this value to help distinguish between builds when the most current build has new assets that could cause issues with older builds connecting.
+
+**Tick Rate:**  This value controls the network tick update rate.
+
+**Connection Approval:** This enables connection approval when this is checked and the NetworkManager.ConnectionApprovalCallback is assigned.
+
+**LogLevel:**  Sets the network logging level
+
+**PlayerPrefab:**  When a prefab is assigned, the prefab will be instantiated as the player object and assigned to the newly connected and authorized client. [7]
+
+This and all other NetworkManager features work together with Netcode. In order to download Netcode and add it to our project, it is necessary to download Unity versions that support Netcode. These are Unity 2020.3, 2021.1, 2021.2, and 2021.3 LTS. In addition, Netcode supports Windows, MacOS and Linux, iOS, and Android platforms. But Netcode does not support the WebGL platform because it does not allow access to IP Sockets. [8]
 
 ## What is Augmented Reality (AR)?
 Augmented reality (AR) is an enhanced version of the real physical world that is achieved through the use of digital visual elements, sound, or other sensory stimuli and delivered via technology.

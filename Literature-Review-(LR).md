@@ -329,47 +329,47 @@ Based on the information above, we can conclude that artificial intelligence is 
 In summary, in an environment where the game industry is growing, it is inevitable that AR games will also be popular. AR-style games add more realism to games and draw users more in. For example, thanks to Pokemon GO, people have found the experience of reliving their childhood feelings thanks to AR game. Based on this idea, we redesigned the Beyblade game with AR technology and aimed to make it a game closer to a more realistic player experience with AI. In light of all this, our research focuses on AR Beyblade with AI to achieve the team purpose or desired results.
 
 ## References
-[1]https://en.wikipedia.org/wiki/Beyblade
+[1] https://en.wikipedia.org/wiki/Beyblade
 
-[2]https://core.ac.uk/download/pdf/84832291.pdf
+[2] https://core.ac.uk/download/pdf/84832291.pdf
    
-[3]https://pdfs.semanticscholar.org/b656/0c35ce1f0484cc2fc75cada34b580953c9ff.pdf
+[3] https://pdfs.semanticscholar.org/b656/0c35ce1f0484cc2fc75cada34b580953c9ff.pdf
  
-[4]https://www.incredibuild.com/blog/top-7-gaming-engines-you-should-consider
+[4] https://www.incredibuild.com/blog/top-7-gaming-engines-you-should-consider
 
-[5]https://documentation.help/Photon-Unity-Networking-1.91/general.html
+[5] https://documentation.help/Photon-Unity-Networking-1.91/general.html
  
-[6]https://www.researchgate.net/profile/Pratik-Patil-11/publication/312591645_Cross-platform_Application_Development_using_Unity_Game_Engine/links/5884d39faca272b7b44a847f/Cross-platform-Application-Development-using-Unity-Game-Engine.pdf
+[6] https://www.researchgate.net/profile/Pratik-Patil-11/publication/312591645_Cross-platform_Application_Development_using_Unity_Game_Engine/links/5884d39faca272b7b44a847f/Cross-platform-Application-Development-using-Unity-Game-Engine.pdf
  
-[7]https://www.theseus.fi/bitstream/handle/10024/108970/Jetsonen_Timo.pdf?sequence=1
+[7] https://www.theseus.fi/bitstream/handle/10024/108970/Jetsonen_Timo.pdf?sequence=1
   
-[8]https://docs-multiplayer.unity3d.com/
+[8] https://docs-multiplayer.unity3d.com/
    
 [9] John K. Haas, A History of the Unity Game Engine, March 2014
   
-[10]https://docs.unity3d.com/Manual/AssetWorkflow.html
+[10] https://docs.unity3d.com/Manual/AssetWorkflow.html
  
-[11]https://docs.unity3d.com/Manual/PhysicsSection.html
+[11] https://docs.unity3d.com/Manual/PhysicsSection.html
  
-[12]https://hub.packtpub.com/harrison-ferrone-why-c-preferred-programming-language-building-games-unity/
+[12] https://hub.packtpub.com/harrison-ferrone-why-c-preferred-programming-language-building-games-unity/
  
-[13]https://docs.unity3d.com/Manual/AnimationSection.html
+[13] https://docs.unity3d.com/Manual/AnimationSection.html
  
-[14]https://www.investopedia.com/terms/a/augmented-reality.asp
+[14] https://www.investopedia.com/terms/a/augmented-reality.asp
  
-[15]https://ieeexplore.ieee.org/abstract/document/666641
+[15] https://ieeexplore.ieee.org/abstract/document/666641
  
-[16]https://techinnovations.info/why-every-organization-needs-an-augmented-reality-strategy/?gclid=EAIaIQobChMIutnf4MSc-wIViJeyCh0p1gljEAAYASAAEgLcqfD_BwE
+[16] https://techinnovations.info/why-every-organization-needs-an-augmented-reality-strategy/?gclid=EAIaIQobChMIutnf4MSc-wIViJeyCh0p1gljEAAYASAAEgLcqfD_BwE
  
-[17]https://www.myayan.com/advantages-and-disadvantages-of-ar-augmented-reality
+[17] https://www.myayan.com/advantages-and-disadvantages-of-ar-augmented-reality
 
-[18]https://www.modelry.ai/blog/arkit-vs-arcore#:~:text=Both%20kits%20have%20their%20strengths,alongside%20the%20hardware%20they%20serve
+[18] https://www.modelry.ai/blog/arkit-vs-arcore#:~:text=Both%20kits%20have%20their%20strengths,alongside%20the%20hardware%20they%20serve
 
-[19]https://www.makeuseof.com/is-arcore-or-arkit-better-for-augmented-reality/
+[19] https://www.makeuseof.com/is-arcore-or-arkit-better-for-augmented-reality/
 
-[20]https://developers.google.com/ar/develop
+[20] https://developers.google.com/ar/develop
 
-[21]https://medium.com/mindorks/what-is-arcore-by-all-you-need-to-know-to-get-started-b3715734cdd3
+[21] https://medium.com/mindorks/what-is-arcore-by-all-you-need-to-know-to-get-started-b3715734cdd3
 
 [22] https://www.tekrevol.com/blogs/22-best-augmented-reality-games/
 
@@ -379,9 +379,9 @@ In summary, in an environment where the game industry is growing, it is inevitab
  
 [25] https://www.javatpoint.com/application-of-ai 
 
-[26]https://www.arm.com/glossary/ai-in-gaming#:~:text=AI%20in%20gaming%20refers%20to,behavior%20in%20the%20game%20world.
+[26] https://www.arm.com/glossary/ai-in-gaming#:~:text=AI%20in%20gaming%20refers%20to,behavior%20in%20the%20game%20world.
  
-[27]https://bernardmarr.com/the-amazing-ways-ai-and-machine-learning-are-used-in-the-gaming-industry/
+[27] https://bernardmarr.com/the-amazing-ways-ai-and-machine-learning-are-used-in-the-gaming-industry/
  
 [28] https://pianalytix.com/role-of-artificial-intelligence-in-gaming/
 
@@ -389,9 +389,9 @@ In summary, in an environment where the game industry is growing, it is inevitab
 
 [30] https://www.saagie.com/blog/artificial-intelligence-in-video-games/ 
 
-[31]https://research.aimultiple.com/ar-ai/#:~:text=AR%20software%20derives%20information%20about,text%20analysis%2C%20and%20scene%20labeling
+[31] https://research.aimultiple.com/ar-ai/#:~:text=AR%20software%20derives%20information%20about,text%20analysis%2C%20and%20scene%20labeling
 
-[32]https://mark-riedl.medium.com/augmented-reality-games-need-artificial-intelligence-b8f57ec4e5a9#:~:text=Because%20the%20game%20plays%20out,game%20actions%20of%20the%20player. 
+[32] https://mark-riedl.medium.com/augmented-reality-games-need-artificial-intelligence-b8f57ec4e5a9#:~:text=Because%20the%20game%20plays%20out,game%20actions%20of%20the%20player. 
 
 [33] K. Salen and E. Zimmerman, Rules of Play: Game Design Fundamentals, vol. 1, MIT Press, 2004.
 

@@ -1,12 +1,11 @@
 # 🕹️ Welcome to CENG-407-408-2022-2023-Beyblade-AR-Game Wiki!
 
-|-------------------------------|
+| --- | --- | --- | --- | --- | --- | --- |
 
 You can read all the documentation and follow the preparation process of our project here.
 
 # This Wiki Page Includes:
 
-- 
 - [Project Work Plan](https://docs.google.com/spreadsheets/d/1F9G8BmoTdLGewfbCkq3wQAJNknUVJ0pj/edit?usp=sharing&ouid=105997685064603446906&rtpof=true&sd=true)
 - [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Literature-Review-(LR))
 - [SRS](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Software-Requirement-Specification-(SRS))

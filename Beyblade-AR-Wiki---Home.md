@@ -1,3 +1,7 @@
+# 🕹️ Welcome to CENG-407-408-2022-2023-Beyblade-AR-Game Wiki!
+
+|-------------------------------|
+
 You can read all the documentation and follow the preparation process of our project here.
 
 # This Wiki Page Includes:

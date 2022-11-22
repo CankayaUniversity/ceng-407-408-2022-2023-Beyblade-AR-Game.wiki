@@ -5,7 +5,6 @@
 You can read all the documentation and follow the preparation process of our project here.
 
 ## This Wiki Page Includes:
----
 
 - [Project Work Plan](https://docs.google.com/spreadsheets/d/1F9G8BmoTdLGewfbCkq3wQAJNknUVJ0pj/edit?usp=sharing&ouid=105997685064603446906&rtpof=true&sd=true)
 - [Literature Review](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Literature-Review-(LR))
@@ -17,7 +16,6 @@ You can read all the documentation and follow the preparation process of our pro
 - [Ayşe Öztan](https://github.com/ayseoztan-99) - 201811049
 - [Egemen Cengiz](https://github.com/cengiss) - 201811016
 - [Erce Altun](https://github.com/ercealtun) - 201811005
----
 
 ## Advisor
 - [Dr. Serdar Arslan](https://github.com/serdarslan/)

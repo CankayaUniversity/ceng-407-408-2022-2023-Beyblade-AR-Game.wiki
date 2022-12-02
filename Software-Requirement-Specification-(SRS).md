@@ -44,14 +44,15 @@ In our project, it is aimed to develop the strategic Beyblade game played on the
 # References 
 We used IEEE Std 830™-1998(R2009) Recommended Practice for Software Requirements Specifications.
 
-# Overall Description
-This part will clarify of the principal aspect of Beyblade Augmented Reality system and necessities.
-
 # Overview of Document
 The document consists of 3 main titles.
 - The first title gives information about the document, such as the articles used as references and the terms used in the article.
 - The second title introduces the system. Function properties used, user classes Characteristics and requirements for creating the system.
 - The last title gives a detailed introduction to the requirements, such as the interface requirements used and the explanation of the requirements in detail.
+
+
+# Overall Description
+This part will clarify of the principal aspect of Beyblade Augmented Reality system and necessities.
 
 ## Product Perspective
 Our system includes multiple software subsystems. We also used multiple computer engineering disciplines as we aimed to promote our system as a product. On the other hand, our project includes 4 main computer science concepts: augmented reality algorithms that detect 3D environment, artificial intelligence algorithms, network algorithms and advanced C# game algorithms. We will use the C# programming language for these techniques. Also, there are different tools and IDEs used for the development process. In this section, we have summarized which features are included in the software.

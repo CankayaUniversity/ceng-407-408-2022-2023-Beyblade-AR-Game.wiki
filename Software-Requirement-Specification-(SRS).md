@@ -103,7 +103,7 @@ Main Flow
 
 Alternative Flow Description
 
-* <A1> If the player did not download the game, he/she must download it first.
+* (A1) If the player did not download the game, he/she must download it first.
 
 * <A2> The player clicks on exit button directly.
 

@@ -103,13 +103,13 @@ Main Flow
 
 Alternative Flow Description
 
-* (A1) If the player did not download the game, he/she must download it first.
+* A1- If the player did not download the game, he/she must download it first.
 
-* <A2> The player clicks on exit button directly.
+* A2- The player clicks on exit button directly.
 
-* <A3.1> The player continue with ‘Start Game’ button.
+* A3.1- The player continue with ‘Start Game’ button.
 
-* <A3.2> If the player wants the quit before the round has finished, he/she clicks ‘Options’ button and chose to exit the game or he/she chooses not to play at all and directly exit.
+* A3.2- If the player wants the quit before the round has finished, he/she clicks ‘Options’ button and chose to exit the game or he/she chooses not to play at all and directly exit.
 
 
 ## Login and Register Game Use Case
@@ -130,9 +130,9 @@ Related Use Cases:
 
 Typical Flow Description:
 
-	Pre-Condition: The player should have smart phone and download the game.
+Pre-Condition: The player should have smart phone and download the game.
 
-	Post Condition: The player registers and logs in the game.
+Post Condition: The player registers and logs in the game.
 
 Main Flow
 
@@ -146,15 +146,66 @@ Main Flow
 
 Alternative Flow Description
 
-* <A1> If the player did not download the game, he/she must download it first.
+* A1- If the player did not download the game, he/she must download it first.
 
-* <A2> If player enters his/her wrong email address, the system asks for valid e-mail address again.
+* A2- If player enters his/her wrong email address, the system asks for valid e-mail address again.
 
-* <A3.1> If player enters wrong information ,the system asks again for information.
+* A3.1- If player enters wrong information ,the system asks again for information.
 
-* <A3.2> If player forgets password ,clicks ‘Forget Password’ button.
+* A3.2- If player forgets password ,clicks ‘Forget Password’ button.
 
-* <A4> If the player wants change his/her login information or log out, can change it from options ‘Account Settings’.
+* A4- If the player wants change his/her login information or log out, can change it from options ‘Account Settings’.
+
+## Single Player Mode
+![image](https://user-images.githubusercontent.com/79843895/205494713-609216cf-f5c3-43c4-a592-4d82c3475a16.png)
+**Brief Description:** This use case shows single player game mode. In this game mode, the player who has downloaded the game enters the game and clicks the 'Start Game' button, which belongs to the single-player mode. Before starting the game, he/she chooses 'noob' and 'pro' game difficulty modes. When he starts the game, the player chooses the Beyblade that suits his/her skills. In the game, the player can use the abilities according to his needs and see the game score shown by the system. After the game is completed, the winner is given to the screen. The player can log out or continue with a new game again.
+Use Case Name : Single Player Mode
+
+Use Case Number : UC3
+
+Authors : Doğa Düzgöl, Ayşe Öztan, Ahmet Faruk İloğlu, Erce Altun,Egemen Cengiz
+
+Actors: Players, AI
+
+Overview: This use case captures a player of the system enters and plays the game.
+
+Related Use Cases: Select Difficulty, Select Skills
+
+Typical Flow Description:
+
+Pre-Condition: The player should have smart phone and download the game.
+
+Post Condition: The player plays the game.
+
+Main Flow
+
+1-The player clicks on the game downloaded from Appstore or Google Play via the main menu. (A1)
+
+2-The player clicks the ‘Play Game’ button. (A2)
+
+3-The player selects ‘Single Player Mode’.
+
+3-The player selects game difficulty level. (A3)
+
+4-The player selects the Beyblade according to his/her needs.
+
+5-The player starts the game with ‘ Throwing Beyblade’.
+
+6-While player is playing the game, he/she can select the skills which needed in game. (A4)
+
+7-After the round has finished, the system shows winner via ‘Scoreboard’.(A5)
+
+8- Player clicks the ‘Exit‘ button. (A6)
+
+Alternative Flow Description
+* A1- If the player did not download the game, he/she must download it first.
+* A2- The player clicks on exit button directly.
+* A3.1- The player selects the level as “Noob” for easier game.
+* A3.2- The player selects the level as “Pro” for harder game.
+* A4- The player prefers not to use any skills.
+* A5- The player exits before round has finished from ‘Options’ menu.
+* A6- The player can continue with ‘Start Game’ button.
+
 
 
 

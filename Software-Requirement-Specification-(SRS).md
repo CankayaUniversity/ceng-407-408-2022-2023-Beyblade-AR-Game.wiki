@@ -24,7 +24,7 @@ We used IEEE Std 830™-1998(R2009) Recommended Practice for Software Requiremen
 # Overview of Document
 The document consists of 3 main titles.
 - The first title gives information about the document, such as the articles used as references and the terms used in the article.
-- The second title introduces the system. Function properties used, user classes Characteristics and requirements for creating the system.
+- The second title introduces the system. Function properties used, user classes characteristics, and requirements for creating the system.
 - The last title gives a detailed introduction to the requirements, such as the interface requirements used and the explanation of the requirements in detail.
 
 

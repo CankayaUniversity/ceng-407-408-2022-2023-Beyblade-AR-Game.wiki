@@ -67,7 +67,7 @@ The project was to be developed using Scrum, an agile software development metho
 ###  Software Interfaces
 ###  Communication Interfaces
 
-##Functional Requirements
+## Functional Requirements
 
 ### Start/Exit Game Use Case
 ![image](https://user-images.githubusercontent.com/79843895/205492609-6451df99-dc3c-4245-b523-0a1e1174d830.png)

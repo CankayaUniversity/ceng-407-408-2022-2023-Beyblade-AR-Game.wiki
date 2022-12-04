@@ -93,7 +93,7 @@ Pre-Condition: The player should have smart phone and download the game.
 
 Post Condition: The player logs in and out of game.
 
-Main Flow
+**Main Flow**
 
 1- The player clicks on the game downloaded from Appstore or Google Play via the main menu. (A1)
 
@@ -101,7 +101,7 @@ Main Flow
 
 3- After the round has finished, player clicks the ’Exit ’ button. (A3)
 
-Alternative Flow Description
+**Alternative Flow Description**
 
 * A1- If the player did not download the game, he/she must download it first.
 
@@ -136,7 +136,7 @@ Pre-Condition: The player should have smart phone and download the game.
 
 Post Condition: The player registers and logs in the game.
 
-Main Flow
+**Main Flow**
 
 1-The player clicks on the game downloaded from Appstore or Google Play via the main menu. (A1)
 
@@ -146,7 +146,7 @@ Main Flow
 
 4-The system automatically saves account and make account stayed in.(A4)
 
-Alternative Flow Description
+**Alternative Flow Description**
 
 * A1- If the player did not download the game, he/she must download it first.
 
@@ -183,7 +183,7 @@ Pre-Condition: The player should have smart phone and download the game.
 
 Post Condition: The player plays the game.
 
-Main Flow
+**Main Flow**
 
 1-The player clicks on the game downloaded from Appstore or Google Play via the main menu. (A1)
 
@@ -203,7 +203,7 @@ Main Flow
 
 8- Player clicks the ‘Exit‘ button. (A6)
 
-Alternative Flow Description
+**Alternative Flow Description**
 * A1- If the player did not download the game, he/she must download it first.
 * A2- The player clicks on exit button directly.
 * A3.1- The player selects the level as “Noob” for easier game.
@@ -237,7 +237,7 @@ Pre-Condition: The player should have smart phone and download the game.
 
 Post Condition: The player plays the game.
 
-Main Flow
+**Main Flow**
 
 1-The player clicks on the game downloaded from Appstore or Google Play via the main menu. (A1)
 
@@ -261,7 +261,7 @@ Main Flow
 
 10-The player clicks the ’Exit Room’ button. (A8)
 
-Alternative Flow Description
+**Alternative Flow Description**
 
 * A1- If the player did not download the game, he/she must download it first.
 
@@ -306,13 +306,13 @@ Pre-Condition: The player must be entered the ‘Single Player Mode’.
 
 Post Condition: The player selects the level of the game.
 
-Main Flow
+**Main Flow**
 
 1-The player selects game difficulty level. (A1)
 
 2-The player completes selecting level of the game difficulty.
 
-Alternative Flow Description
+**Alternative Flow Description**
 
 * A1.1- The player selects the level as “Noob” for easier game.
 
@@ -344,11 +344,11 @@ Pre-Condition: The player must be started the game.
 
 Post Condition: The player selects the skills to use in the game.
 
-Main Flow
+**Main Flow**
 
 1-The player can choose the skill according to his/her needs in the game.
 
-Alternative Flow Description
+**Alternative Flow Description**
 * A1.1- The player selects the level as “Speed Boost” for boosting his/her speed in game.
 
 * A1.2- The player selects the level as “Shield” for protect his/her Beyblade from attacks from AI or other attackers’ skills.
@@ -383,7 +383,7 @@ Pre-Condition: The player should have smart phone and download the game.
 
 Post Condition: The player changes the settings.
 
-Main Flow
+**Main Flow**
 
 1-The player clicks on the game downloaded from Appstore or Google Play via the main menu. (A1)
 
@@ -396,11 +396,12 @@ Main Flow
 5-The player clicks ‘Account Settings’ to log out or change login information.
 
 6- The player clicks ‘Graphic Settings’ to adjust the graphic settings and set higher or lower resolution. (A3)
+
 7- The player clicks ‘Return to Main Menu‘ exit from game and go back to main menu.
 
 8-The player exits the game.(A4)
 
-Alternative Flow Description
+**Alternative Flow Description**
 
 * A1- If the player did not download the game, he/she must download it first.
 

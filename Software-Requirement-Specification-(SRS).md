@@ -72,6 +72,7 @@ The project was to be developed using Scrum, an agile software development metho
 ### Start/Exit Game Use Case
 
 ![image](https://user-images.githubusercontent.com/79843895/205492609-6451df99-dc3c-4245-b523-0a1e1174d830.png)
+
 **Brief Description:** This use case shows the game entry and exit use case. If the player downloads the game to his/her phone from the Appstore or Google Play, he/she can open the game by clicking the game icon on the main menu of the phone. The player may or may not choose to play at his discretion. To leave the game, the player must click on the 'Exit' button.
 
 **Initial Step by Step Description:**

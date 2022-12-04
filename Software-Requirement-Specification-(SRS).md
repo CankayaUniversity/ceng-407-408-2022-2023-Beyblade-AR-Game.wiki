@@ -103,13 +103,13 @@ Main Flow
 
 Alternative Flow Description
 
- <A1> If the player did not download the game, he/she must download it first.
+- <A1> If the player did not download the game, he/she must download it first.
 
- <A2> The player clicks on exit button directly.
+- <A2> The player clicks on exit button directly.
 
- <A3.1> The player continue with ‘Start Game’ button.
+- <A3.1> The player continue with ‘Start Game’ button.
 
- <A3.2> If the player wants the quit before the round has finished, he/she clicks ‘Options’ button and chose to exit the game or he/she chooses not to play at all and directly exit.
+- <A3.2> If the player wants the quit before the round has finished, he/she clicks ‘Options’ button and chose to exit the game or he/she chooses not to play at all and directly exit.
 
 
 ## Login and Register Game Use Case

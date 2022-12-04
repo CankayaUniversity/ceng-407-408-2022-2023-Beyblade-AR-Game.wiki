@@ -349,13 +349,13 @@ Main Flow
 1-The player can choose the skill according to his/her needs in the game.
 
 Alternative Flow Description
-A1.1- The player selects the level as “Speed Boost” for boosting his/her speed in game.
+* A1.1- The player selects the level as “Speed Boost” for boosting his/her speed in game.
 
-A1.2- The player selects the level as “Shield” for protect his/her Beyblade from attacks from AI or other attackers’ skills.
+* A1.2- The player selects the level as “Shield” for protect his/her Beyblade from attacks from AI or other attackers’ skills.
 
-A1.3- The player selects the level as “Retarder” for decreasing the speed of enemy Beyblade.
+* A1.3- The player selects the level as “Retarder” for decreasing the speed of enemy Beyblade.
 
-A1.4- The player selects the level as “Heal” for increasing Beyblade’s health.
+* A1.4- The player selects the level as “Heal” for increasing Beyblade’s health.
 
 
 ## Option Use Case
@@ -402,21 +402,21 @@ Main Flow
 
 Alternative Flow Description
 
-A1- If the player did not download the game, he/she must download it first.
+* A1- If the player did not download the game, he/she must download it first.
 
-A2.1- The player increases volume of the game by selecting “+” button.
+* A2.1- The player increases volume of the game by selecting “+” button.
 
-A2.2- The player decreases volume of the game by selecting “-” button.
+* A2.2- The player decreases volume of the game by selecting “-” button.
 
-A2.3- The player chooses to do not make any change and press ‘ Back’ button and go back.
+* A2.3- The player chooses to do not make any change and press ‘ Back’ button and go back.
 
-A3.1- The player selects resolution of the game as “Higher”.
+* A3.1- The player selects resolution of the game as “Higher”.
 
-A3.2- The player selects resolution of the game as “Lower”.
+* A3.2- The player selects resolution of the game as “Lower”.
 
-A3.3- The player chooses to do not make any change and press ‘ Back’ button and go back.
+* A3.3- The player chooses to do not make any change and press ‘ Back’ button and go back.
 
-A4- The player continues with ‘Start Game’ button.
+* A4- The player continues with ‘Start Game’ button.
 
 
 

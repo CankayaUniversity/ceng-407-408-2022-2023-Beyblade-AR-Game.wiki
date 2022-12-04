@@ -70,7 +70,29 @@ The project was to be developed using Scrum, an agile software development metho
 ## Functional Requirements
 
 ### Start/Exit Game Use Case
+
 ![image](https://user-images.githubusercontent.com/79843895/205492609-6451df99-dc3c-4245-b523-0a1e1174d830.png)
+**Brief Description:** This use case shows the game entry and exit use case. If the player downloads the game to his/her phone from the Appstore or Google Play, he/she can open the game by clicking the game icon on the main menu of the phone. The player may or may not choose to play at his discretion. To leave the game, the player must click on the 'Exit' button.
+
+**Initial Step by Step Description:**
+Use Case Name : Start/Exit the Game
+Use Case Number : UC1
+Authors : Doğa Düzgöl, Ayşe Öztan, Ahmet Faruk İloğlu, Erce Altun,Egemen Cengiz
+Actors: Players
+Overview: This use case captures a player of the system enters the game and exists. 
+Typical Flow Description:
+	Pre-Condition: The player should have smart phone and download the game.
+	Post Condition: The player logs in and out of game.
+Main Flow
+1-The player clicks on the game downloaded from Appstore or Google Play via the main menu. (A1)
+2-The player clicks the ‘Start Game’ button. (A2)
+3-After the round has finished, player clicks the ’Exit ’ button. (A3)
+	Alternative Flow Description
+		<A1> If the player did not download the game, he/she must download it first.
+		<A2> The player clicks on exit button directly.
+<A3.1> The player continue with ‘Start Game’ button.
+<A3.2> If the player wants the quit before the round has finished, he/she clicks ‘Options’ button and chose to exit the game or he/she chooses not to play at all and directly exit.
+
 
 
 

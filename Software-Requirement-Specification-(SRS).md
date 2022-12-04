@@ -112,6 +112,53 @@ Alternative Flow Description
  <A3.2> If the player wants the quit before the round has finished, he/she clicks ‘Options’ button and chose to exit the game or he/she chooses not to play at all and directly exit.
 
 
+## Login and Register Game Use Case
+![image](https://user-images.githubusercontent.com/79843895/205493307-d99f27b4-1edd-4a9c-9581-376f1f741dd5.png)
+**Brief Description:** This use case shows register and login to the system. The player has to register first and then login into his/her account which will be saved by the system.
+
+Use Case Name : Login & Register the Game
+
+Use Case Number : UC2
+
+Authors : Doğa Düzgöl, Ayşe Öztan, Ahmet Faruk İloğlu, Erce Altun,Egemen Cengiz
+
+Actors: Players
+
+Overview: This use case captures a player of the system registers and logs the system
+
+Related Use Cases: 
+
+Typical Flow Description:
+
+	Pre-Condition: The player should have smart phone and download the game.
+
+	Post Condition: The player registers and logs in the game.
+
+Main Flow
+
+1-The player clicks on the game downloaded from Appstore or Google Play via the main menu. (A1)
+
+2-The player fills in the blank settings to enter his/her own information and create password. (A2)
+
+3-After system admin authenticates the account, player can login to the game with e-mail address and password. (A3)
+
+4-The system automatically saves account and make account stayed in.(A4)
+
+Alternative Flow Description
+
+<A1> If the player did not download the game, he/she must download it first.
+
+<A2> If player enters his/her wrong email address, the system asks for valid e-mail address again.
+
+<A3.1> If player enters wrong information ,the system asks again for information.
+
+<A3.2> If player forgets password ,clicks ‘Forget Password’ button.
+
+<A4> If the player wants change his/her login information or log out, can change it from options ‘Account Settings’.
+
+
+
+
 
 
 

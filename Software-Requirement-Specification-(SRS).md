@@ -158,7 +158,7 @@ Alternative Flow Description
 
 * A4- If the player wants change his/her login information or log out, can change it from options ‘Account Settings’.
 
-## Single Player Mode
+## Single Player Mode Use Case
 ![image](https://user-images.githubusercontent.com/79843895/205494713-609216cf-f5c3-43c4-a592-4d82c3475a16.png)
 
 **Brief Description:** This use case shows single player game mode. In this game mode, the player who has downloaded the game enters the game and clicks the 'Start Game' button, which belongs to the single-player mode. Before starting the game, he/she chooses 'noob' and 'pro' game difficulty modes. When he starts the game, the player chooses the Beyblade that suits his/her skills. In the game, the player can use the abilities according to his needs and see the game score shown by the system. After the game is completed, the winner is given to the screen. The player can log out or continue with a new game again.
@@ -211,6 +211,117 @@ Alternative Flow Description
 * A4- The player prefers not to use any skills.
 * A5- The player exits before round has finished from ‘Options’ menu.
 * A6- The player can continue with ‘Start Game’ button.
+
+## Multiplayer Mode Use Case
+![image](https://user-images.githubusercontent.com/79843895/205495165-fd7d80e1-1d2e-4f1a-b738-45d8a9726f0c.png)
+
+**Brief Description:** This use case show multiplayer game mode.In this game mode, the player who has downloaded the game enters the game and clicks the 'Join Room' button belonging to the multiplayer mode. When the player is ready to enter the game, he/she clicks the "I am ready to play" button or returns with the "Back" button if he/she is not ready. When the player starts the game, he/she chooses the Beyblade that suits him/her needs. In the game, they can use their abilities according to their needs and see the game score shown by the system. At the same time, they can send messages to each other with the opposing opponent. After the game is completed, the winner is given to the screen. The player can log out or continue with a new game again.
+
+**Initial Step by Step Description:**
+
+Use Case Name : Multi Player Mode
+
+Use Case Number : UC4
+
+Authors : Doğa Düzgöl, Ayşe Öztan, Ahmet Faruk İloğlu, Erce Altun,Egemen Cengiz
+
+Actors: Players
+
+Overview: This use case captures a player of the system enters and plays the game with other players.
+
+Related Use Cases: Select Difficulty, Select Skills
+
+Typical Flow Description:
+
+Pre-Condition: The player should have smart phone and download the game.
+
+Post Condition: The player plays the game.
+
+Main Flow
+
+1-The player clicks on the game downloaded from Appstore or Google Play via the main menu. (A1)
+
+2-The player clicks the ‘Play Game’ button. (A2)
+
+3-The player selects ‘Multiplayer Mode’.
+
+3-The player selects the room.(A3)
+
+4-The player clicks “I am ready to play” button.(A4)
+
+5-In the playroom, the screen that allows users to send messages to each other appears.(A5)
+
+6-The player selects the Beyblade.
+
+7-The player throws the Beyblade.
+
+8-While player playing the game, he/she can select the skills which needed. (A6)
+
+9-After the round has finished, the system shows winner. (A7)
+
+10-The player clicks the ’Exit Room’ button. (A8)
+
+Alternative Flow Description
+
+* A1- If the player did not download the game, he/she must download it first.
+
+* A2- The player clicks on exit button directly.
+
+* A3- If the player do not want to select room, system assign room for user.
+
+* A4- The player press “Back” button to not to play.
+
+* A5- Players prefer not to use chat feature.
+
+* A6- The player prefer not to use any skills.
+
+* A7- The player exits before round has finished from ‘Options’ menu.
+
+* A8- The players continues with ‘Start Game’ button.
+
+
+
+## Select Level Use Case
+![image](https://user-images.githubusercontent.com/79843895/205494996-2cf47751-27ac-46dd-bfba-5a0ecc60e47b.png)
+
+**Brief Description:** This use case shows selecting level of game difficulty. In this game mode, the player who has entered the game, can select game level according to his/her ability or what they want.
+
+**Initial Step by Step Description:**
+
+Use Case Name : Select Level 
+
+Use Case Number : UC5
+
+Authors : Doğa Düzgöl, Ayşe Öztan, Ahmet Faruk İloğlu, Erce Altun,Egemen Cengiz
+
+Actors: Players, AI
+
+Overview: This use case captures a player of the system chooses the difficulty of game.
+
+Related Use Cases: Single Mode Player, Multiplayer Mode
+
+Typical Flow Description:
+
+Pre-Condition: The player must be entered the ‘Single Player Mode’.
+
+Post Condition: The player selects the level of the game.
+
+Main Flow
+
+1-The player selects game difficulty level. (A1)
+
+2-The player completes selecting level of the game difficulty.
+
+Alternative Flow Description
+
+* A1.1- The player selects the level as “Noob” for easier game.
+
+* A1.2- The player selects the level as “Pro” for harder game.
+
+
+
+
+
 
 
 

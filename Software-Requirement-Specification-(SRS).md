@@ -116,6 +116,8 @@ Alternative Flow Description
 ![image](https://user-images.githubusercontent.com/79843895/205493307-d99f27b4-1edd-4a9c-9581-376f1f741dd5.png)
 **Brief Description:** This use case shows register and login to the system. The player has to register first and then login into his/her account which will be saved by the system.
 
+**Initial Step by Step Description:**
+
 Use Case Name : Login & Register the Game
 
 Use Case Number : UC2
@@ -158,7 +160,11 @@ Alternative Flow Description
 
 ## Single Player Mode
 ![image](https://user-images.githubusercontent.com/79843895/205494713-609216cf-f5c3-43c4-a592-4d82c3475a16.png)
+
 **Brief Description:** This use case shows single player game mode. In this game mode, the player who has downloaded the game enters the game and clicks the 'Start Game' button, which belongs to the single-player mode. Before starting the game, he/she chooses 'noob' and 'pro' game difficulty modes. When he starts the game, the player chooses the Beyblade that suits his/her skills. In the game, the player can use the abilities according to his needs and see the game score shown by the system. After the game is completed, the winner is given to the screen. The player can log out or continue with a new game again.
+
+**Initial Step by Step Description:**
+
 Use Case Name : Single Player Mode
 
 Use Case Number : UC3

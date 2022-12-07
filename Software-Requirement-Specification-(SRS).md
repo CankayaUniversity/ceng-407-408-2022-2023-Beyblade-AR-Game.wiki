@@ -419,6 +419,18 @@ Post Condition: The player changes the settings.
 
 * A4- The player continues with ‘Start Game’ button.
 
+# Software System Attributes
+| Attributes | Description |
+| --- | --- |
+| Portability |The game can be played on iOS, iPadOS and Android operating systems. |
+| Performance |If the system requirements specified in the documentation are met, the player can play the game more comfortably. |
+| Usability |Using AR technology, the player must create the ground on which player wants to play.Before the game starts, the player can choose one of the single, multi, or artificial intelligence options from the menu section.The player can choose the room in which player wants to play the game.|
+| Adaptability |There is no requirement for adaptability because no data from the run time is collected and saved. |
+
+
+
+# Safety Requirement
+At least 1 square meter of space is required to play Beyblade1999. This space is required for AR technology to scan. When Beyblade1999 is played for a long time, it can cause sleep disorders, posture disorders, stress and eye problems.
 
 
 

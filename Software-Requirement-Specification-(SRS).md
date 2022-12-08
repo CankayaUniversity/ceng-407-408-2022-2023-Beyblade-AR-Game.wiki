@@ -3,7 +3,7 @@
 ---
 
 | Doğa DÜZGÖL, Ahmet Faruk İLOĞLU, Ayşe ÖZTAN, Egemen CENGİZ, Erce ALTUN|
-| --- |
+
 | Department of Computer Engineering, Çankaya University |
 
 ---
@@ -22,6 +22,7 @@ In our project, it is aimed to develop the strategic Beyblade game played on the
 
 ## Glossary
 | Term | Definition |
+| --- | --- |
 | Player | The person who plays the game. |
 | Unity 3D | A cross-platform game engine developed by Unity Technologies. | 
 

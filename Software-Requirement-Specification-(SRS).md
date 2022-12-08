@@ -463,14 +463,14 @@ Post Condition: The player changes the settings.
 
 ### Android:
 
-•	Android 6 or above. 
-•	Preferred resolution of 720×1280 pixels. 
-•	Strong internet connection (Wi-Fi, 3G, 4G or 5G)
+•	Android 6 or above.   
+•	Preferred resolution of 720×1280 pixels.  
+•	Strong internet connection (Wi-Fi, 3G, 4G or 5G).  
 ### iOS:
 
-•	iPhone 6s or above. 
-•	iOS 12 or above. 
-•	Strong internet connection (Wi-Fi, 3G, 4G or 5G)
+•	iPhone 6s or above.   
+•	iOS 12 or above.  
+•	Strong internet connection (Wi-Fi, 3G, 4G or 5G).  
 
 We advise utilizing phones with 2GB or more RAM for the best Beyblade AR Game experience. We advise trying the following troubleshooting actions if your device is frequently crashing or underperforming while you are playing Beyblade AR Game:
 

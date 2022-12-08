@@ -78,7 +78,7 @@ The project was to be developed using Scrum, an agile software development metho
 
 ## User Characteristic
 
-###Players
+### Players
 
 1. Players must have a smartphone.
 
@@ -88,7 +88,7 @@ The project was to be developed using Scrum, an agile software development metho
 
 4. Players need to know the use of smartphones to a certain extent and log in to the application.
 
-###System
+### System
 
 1. The system starts the game when the player enters the game.
 

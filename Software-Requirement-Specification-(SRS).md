@@ -461,12 +461,12 @@ Post Condition: The player changes the settings.
 
 ## Performance Requirement
 
-### Android:
+### Android
 
 •	Android 6 or above.   
 •	Preferred resolution of 720×1280 pixels.  
 •	Strong internet connection (Wi-Fi, 3G, 4G or 5G).  
-### iOS:
+### iOS
 
 •	iPhone 6s or above.   
 •	iOS 12 or above.  

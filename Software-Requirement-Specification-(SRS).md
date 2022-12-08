@@ -78,7 +78,26 @@ The project was to be developed using Scrum, an agile software development metho
 
 ## User Characteristic
 
----
+###Players
+
+1. Players must have a smartphone.
+
+2. Players should make sure their smartphones comply with the system requirements.
+
+3. The player must be able to read and understand the English language at a certain level.
+
+4. Players need to know the use of smartphones to a certain extent and log in to the application.
+
+###System
+
+1. The system starts the game when the player enters the game.
+
+2. When the player wants to change anything in the settings, the system adjusts the game according to the player's wishes.
+
+3. When the player wants to play multiplayer, it finds the opponent player in the background and starts the match.
+
+4. When the player wants to exit the game, it removes all the load on the system.
+
 
 # REQUIREMENTS SPECIFICATION
 ## External Interface Requirements
@@ -441,6 +460,23 @@ Post Condition: The player changes the settings.
 * A4- The player continues with ‘Start Game’ button.
 
 ## Performance Requirement
+
+### Android:
+
+•	Android 6 or above
+•	Preferred resolution of 720×1280 pixels
+•	Strong internet connection (Wi-Fi, 3G, 4G or 5G)
+### iOS:
+
+•	iPhone 6s or above
+•	iOS 12 or above
+•	Strong internet connection (Wi-Fi, 3G, 4G or 5G)
+
+We advise utilizing phones with 2GB or more RAM for the best Beyblade AR Game experience. We advise trying the following troubleshooting actions if your device is frequently crashing or underperforming while you are playing Beyblade AR Game:
+
+•	Make that your device is running the most recent version of the operating system (such as iOS or Android) available.
+•	While playing Beyblade AR Game, close any other open applications.
+
 
 ## Software System Attributes
 | Attributes | Description |

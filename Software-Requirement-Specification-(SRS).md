@@ -6,9 +6,11 @@
 | --- |
 | Department of Computer Engineering, Çankaya University |
 
-# Introduction
+# INTRODUCTION
 
 Strategy games or strategy games are games in which the casual and often autonomous decision-making skills of the player are of great importance in determining the outcome. Almost all strategy games require an internal decision-tree style of thinking and usually a very high level of situational awareness. Strategy games are also considered descendants of war games and define strategy in terms of the context of war, although this is more partisan. The definition of a strategy game in its cultural context belongs to a tradition that goes back to war games, involves more strategy than the average video game, incorporates the conventions of a particular game, and is represented by a particular community. should be a game.[1] Strategy games use systems powered by artificial intelligence. That's why game manufacturers use artificial intelligence algorithms that can act in the most realistic way in this game genre. Our project will be to play the strategic augmented reality game. In this part of the report, we explained our purpose, the scope of our project, target audience characteristics, glossary, and finally an overview of our SRS document.
+
+---
 
 ## Purpose of This Document
 
@@ -18,18 +20,24 @@ In this project, our aim is to revive and develop the nostalgic Beyblade game wi
 
 In our project, it is aimed to develop the strategic Beyblade game played on the arena, which we place on a 3D virtual plane integrated into the real world. Our project can be played both in single and multiplayer. In the single-player game, the difficulty of the game can be adjusted so that the artificial intelligence will fight the user accordingly. The AI ​​will use damage against the user according to the user's skill usage or at his own will. In multiplayer, players will be able to join the same lobby and play against each other. We will combine multiple engineering disciplines to address these applications. Since our game has both single and multiplayer features, we will learn the use of artificial intelligence and networking for game engines. We will use the Unity artificial intelligence library and algorithms when designing the opponent's brain, and we will use the Unity Photon Network tool and algorithms for multi-game lobbies and connections. Our target audience in this project is those who are interested in the world of augmented reality and metaverse and also want to have a strategic gaming experience. Thanks to the user-based design principles, people will enjoy playing the game without any difficulties from the moment they enter the game.
 
-# References 
+## Glossary
+
+## References 
 We used IEEE Std 830™-1998(R2009) Recommended Practice for Software Requirements Specifications.
 
-# Overview of Document
+## Overview of Document
 The document consists of 3 main titles.
 - The first title gives information about the document, such as the articles used as references and the terms used in the article.
 - The second title introduces the system. Function properties used, user classes characteristics, and requirements for creating the system.
 - The last title gives a detailed introduction to the requirements, such as the interface requirements used and the explanation of the requirements in detail.
 
+---
 
-# Overall Description
+
+# OVERALL DESCRIPTION 
 This part will clarify of the principal aspect of Beyblade Augmented Reality system and necessities.
+
+---
 
 ## Product Perspective
 Our system includes multiple software subsystems. We also used multiple computer engineering disciplines as we aimed to promote our system as a product. On the other hand, our project includes 4 main computer science concepts: augmented reality algorithms that detect 3D environment, artificial intelligence algorithms, network algorithms and advanced C# game algorithms. We will use the C# programming language for these techniques. Also, there are different tools and IDEs used for the development process. In this section, we have summarized which features are included in the software.
@@ -39,7 +47,7 @@ Single player mode is a mode in which the player chooses the opponent's strength
 
 Multiplayer mode is a mode where people enter a virtual room and play in real time.
 
-## Development Methodology
+### Development Methodology
 
 The project was to be developed using Scrum, an agile software development methodology. Scrum is incremental and iterative. In Scrum, major work is divided into sprints and must be completed within a specific time period (average 30 days). Since Scrum is an agile development methodology, each sprint should have the same iteration length. Each sprint contains tasks with their own story points and risk points. The development team should meet every morning for up to 15 minutes. Scrum has his three main roles: Product Owner, Scrum Master and Development Team. The Product Owner is the person who provides the requirements and the Scrum Master is the person who leads the development team. A development team is a group of developers working on a project as planned. Scrum has several advantages. The first advantage is that short sprints and continuous feedback make it easier to manage change. Another advantage is that the morning meeting allows us to resolve issues quickly. It also allows us to produce quality products within the planned time.
 
@@ -59,7 +67,9 @@ The project was to be developed using Scrum, an agile software development metho
 
 ## User Characteristic
 
-# Requirement Specification
+---
+
+# REQUIREMENTS SPECIFICATION
 ## External Interface Requirements
 
 ###  User Interfaces
@@ -67,7 +77,7 @@ The project was to be developed using Scrum, an agile software development metho
 ###  Software Interfaces
 ###  Communication Interfaces
 
-## Functional Requirements
+# Functional Requirements
 
 ### Start/Exit Game Use Case
 
@@ -112,7 +122,7 @@ Post Condition: The player logs in and out of game.
 * A3.2- If the player wants the quit before the round has finished, he/she clicks ‘Options’ button and chose to exit the game or he/she chooses not to play at all and directly exit.
 
 
-## Login and Register Game Use Case
+### Login and Register Game Use Case
 ![image](https://user-images.githubusercontent.com/79843895/205493307-d99f27b4-1edd-4a9c-9581-376f1f741dd5.png)
 **Brief Description:** This use case shows register and login to the system. The player has to register first and then login into his/her account which will be saved by the system.
 
@@ -158,7 +168,7 @@ Post Condition: The player registers and logs in the game.
 
 * A4- If the player wants change his/her login information or log out, can change it from options ‘Account Settings’.
 
-## Single Player Mode Use Case
+### Single Player Mode Use Case
 ![image](https://user-images.githubusercontent.com/79843895/205494713-609216cf-f5c3-43c4-a592-4d82c3475a16.png)
 
 **Brief Description:** This use case shows single player game mode. In this game mode, the player who has downloaded the game enters the game and clicks the 'Start Game' button, which belongs to the single-player mode. Before starting the game, he/she chooses 'noob' and 'pro' game difficulty modes. When he starts the game, the player chooses the Beyblade that suits his/her skills. In the game, the player can use the abilities according to his needs and see the game score shown by the system. After the game is completed, the winner is given to the screen. The player can log out or continue with a new game again.
@@ -212,7 +222,7 @@ Post Condition: The player plays the game.
 * A5- The player exits before round has finished from ‘Options’ menu.
 * A6- The player can continue with ‘Start Game’ button.
 
-## Multiplayer Mode Use Case
+### Multiplayer Mode Use Case
 ![image](https://user-images.githubusercontent.com/79843895/205495165-fd7d80e1-1d2e-4f1a-b738-45d8a9726f0c.png)
 
 **Brief Description:** This use case show multiplayer game mode.In this game mode, the player who has downloaded the game enters the game and clicks the 'Join Room' button belonging to the multiplayer mode. When the player is ready to enter the game, he/she clicks the "I am ready to play" button or returns with the "Back" button if he/she is not ready. When the player starts the game, he/she chooses the Beyblade that suits him/her needs. In the game, they can use their abilities according to their needs and see the game score shown by the system. At the same time, they can send messages to each other with the opposing opponent. After the game is completed, the winner is given to the screen. The player can log out or continue with a new game again.
@@ -281,7 +291,7 @@ Post Condition: The player plays the game.
 
 
 
-## Select Level Use Case
+### Select Level Use Case
 ![image](https://user-images.githubusercontent.com/79843895/205494996-2cf47751-27ac-46dd-bfba-5a0ecc60e47b.png)
 
 **Brief Description:** This use case shows selecting level of game difficulty. In this game mode, the player who has entered the game, can select game level according to his/her ability or what they want.
@@ -318,7 +328,7 @@ Post Condition: The player selects the level of the game.
 
 * A1.2- The player selects the level as “Pro” for harder game.
 
-## Select Skills Use Case
+### Select Skills Use Case
 
 ![image](https://user-images.githubusercontent.com/79843895/205495405-24cf5d23-2c8f-404a-97d7-c35b1568696a.png)
 
@@ -358,7 +368,7 @@ Post Condition: The player selects the skills to use in the game.
 * A1.4- The player selects the level as “Heal” for increasing Beyblade’s health.
 
 
-## Option Use Case
+### Option Use Case
 ![image](https://user-images.githubusercontent.com/79843895/205495592-a1bd4c7c-6e2b-4991-a45e-5eb76876d03c.png)
 
 **Brief Description:** This use case shows option menu  diagram. When players entered the game or staying in game lobby, he/she can display the options menu. The player can execute functions of  continue, audio settings, graphic settings, account settings or return back to main menu and exit game according to their needs.
@@ -419,7 +429,9 @@ Post Condition: The player changes the settings.
 
 * A4- The player continues with ‘Start Game’ button.
 
-# Software System Attributes
+## Performance Requirement
+
+## Software System Attributes
 | Attributes | Description |
 | --- | --- |
 | Portability |The game can be played on iOS, iPadOS and Android operating systems. |
@@ -429,12 +441,15 @@ Post Condition: The player changes the settings.
 
 
 
-# Safety Requirement
+## Safety Requirement
 At least 1 square meter of space is required to play Beyblade1999. This space is required for AR technology to scan. When Beyblade1999 is played for a long time, it can cause sleep disorders, posture disorders, stress and eye problems.
 
 
 
 
+---
+
+# REFERENCES
 
 
 

@@ -6,11 +6,11 @@
 | --- |
 | Department of Computer Engineering, Çankaya University |
 
+---
+
 # INTRODUCTION
 
 Strategy games or strategy games are games in which the casual and often autonomous decision-making skills of the player are of great importance in determining the outcome. Almost all strategy games require an internal decision-tree style of thinking and usually a very high level of situational awareness. Strategy games are also considered descendants of war games and define strategy in terms of the context of war, although this is more partisan. The definition of a strategy game in its cultural context belongs to a tradition that goes back to war games, involves more strategy than the average video game, incorporates the conventions of a particular game, and is represented by a particular community. should be a game.[1] Strategy games use systems powered by artificial intelligence. That's why game manufacturers use artificial intelligence algorithms that can act in the most realistic way in this game genre. Our project will be to play the strategic augmented reality game. In this part of the report, we explained our purpose, the scope of our project, target audience characteristics, glossary, and finally an overview of our SRS document.
-
----
 
 ## Purpose of This Document
 
@@ -36,8 +36,6 @@ The document consists of 3 main titles.
 
 # OVERALL DESCRIPTION 
 This part will clarify of the principal aspect of Beyblade Augmented Reality system and necessities.
-
----
 
 ## Product Perspective
 Our system includes multiple software subsystems. We also used multiple computer engineering disciplines as we aimed to promote our system as a product. On the other hand, our project includes 4 main computer science concepts: augmented reality algorithms that detect 3D environment, artificial intelligence algorithms, network algorithms and advanced C# game algorithms. We will use the C# programming language for these techniques. Also, there are different tools and IDEs used for the development process. In this section, we have summarized which features are included in the software.

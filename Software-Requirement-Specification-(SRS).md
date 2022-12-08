@@ -24,7 +24,12 @@ In our project, it is aimed to develop the strategic Beyblade game played on the
 | Term | Definition |
 | --- | --- |
 | Player | The person who plays the game. |
-| Unity 3D | A cross-platform game engine developed by Unity Technologies. | 
+| Unity 3D | A cross-platform game engine developed by Unity Technologies. |
+| Augmented Reality(AR) | It is the manipulation and augmentation of reality by the computer. |
+| Singleplayer | A game mode in which only one player plays the game. |
+| Multiplayer | A game mode in which many players play the game. |
+| Game Engine | Software framework designed for the development of video games. |
+
 
 ## References 
 We used IEEE Std 830™-1998(R2009) Recommended Practice for Software Requirements Specifications.

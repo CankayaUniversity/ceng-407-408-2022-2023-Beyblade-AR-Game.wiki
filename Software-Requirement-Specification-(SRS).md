@@ -29,6 +29,8 @@ In our project, it is aimed to develop the strategic Beyblade game played on the
 | Singleplayer | A game mode in which only one player plays the game. |
 | Multiplayer | A game mode in which many players play the game. |
 | Game Engine | Software framework designed for the development of video games. |
+| Agile software | It is a specific approach to project management used in software development. |
+
 
 
 ## References 

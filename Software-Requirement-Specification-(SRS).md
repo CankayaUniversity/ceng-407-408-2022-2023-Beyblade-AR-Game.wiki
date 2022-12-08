@@ -25,13 +25,13 @@ In our project, it is aimed to develop the strategic Beyblade game played on the
 | --- | --- |
 | Player | The person who plays the game. |
 | Unity 3D | A cross-platform game engine developed by Unity Technologies. |
-| C# | It is a widely used programming language for web site applications, desktop applications and game creation in general. |
-| Augmented Reality(AR) | It is the manipulation and augmentation of reality by the computer. |
+| C# | It is a widely used programming language for website applications, desktop applications, and game creation in general. |
+| Augmented Reality (AR) | It is the manipulation and augmentation of reality by the computer. |
 | Singleplayer | A game mode in which only one player plays the game. |
 | Multiplayer | A game mode in which many players play the game. |
-| Artificial intelligence (AI) | The ability of a computer or computer-controlled robot to perform tasks often associated with intelligent beings. |
+| Artificial Intelligence (AI) | The ability of a computer or computer-controlled robot to perform tasks often associated with intelligent beings. |
 | Game Engine | Software framework designed for the development of video games. |
-| Agile software | It is a specific approach to project management used in software development. |
+| Agile Software | It is a specific approach to project management used in software development. |
 
 
 

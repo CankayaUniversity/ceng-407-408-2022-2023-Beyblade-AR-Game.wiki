@@ -21,6 +21,9 @@ In this project, our aim is to revive and develop the nostalgic Beyblade game wi
 In our project, it is aimed to develop the strategic Beyblade game played on the arena, which we place on a 3D virtual plane integrated into the real world. Our project can be played both in single and multiplayer. In the single-player game, the difficulty of the game can be adjusted so that the artificial intelligence will fight the user accordingly. The AI ​​will use damage against the user according to the user's skill usage or at his own will. In multiplayer, players will be able to join the same lobby and play against each other. We will combine multiple engineering disciplines to address these applications. Since our game has both single and multiplayer features, we will learn the use of artificial intelligence and networking for game engines. We will use the Unity artificial intelligence library and algorithms when designing the opponent's brain, and we will use the Unity Photon Network tool and algorithms for multi-game lobbies and connections. Our target audience in this project is those who are interested in the world of augmented reality and metaverse and also want to have a strategic gaming experience. Thanks to the user-based design principles, people will enjoy playing the game without any difficulties from the moment they enter the game.
 
 ## Glossary
+| Term | Definition |
+| Player | The person who plays the game. |
+| Unity 3D | A cross-platform game engine developed by Unity Technologies. | 
 
 ## References 
 We used IEEE Std 830™-1998(R2009) Recommended Practice for Software Requirements Specifications.

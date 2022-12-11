@@ -496,6 +496,7 @@ At least 1 square meter of space is required to play Beyblade1999. This space is
 
 # REFERENCES
 
+[1] Software Requirements Specification: "Simulacrum: Simulated Virtual Reality for Emergency Medical Intervention in Battle Field Conditions"
 
 
 

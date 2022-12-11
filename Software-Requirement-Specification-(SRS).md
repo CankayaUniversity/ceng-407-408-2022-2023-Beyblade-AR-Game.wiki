@@ -69,10 +69,8 @@ The project was to be developed using Scrum, an agile software development metho
 |1.2 Beyblade Models' Adjustment| 1.2 Testing of Photon Servers (Without Any Script Changes) | 1.2 Options Panel |
 |2. Creating Scenario| 2. Networking Scripting | 1.3 Login Panel / Main Page |
 |3. Scripting of Beyblade Movement| 3. UI Design of Matchmaking | 2. Creating Scenes |
-|4. Testing of Beyblade Movement| 4. Testing of Multiplayer Environment and Photon Servers (With Script Changes) | 3. Database Design |
-||| 3.1 Scripting of database queries |
-||| 4. Usability Testing |
-||| 5. Release |
+|4. Testing of Beyblade Movement| 4. Testing of Multiplayer Environment and Photon Servers (With Script Changes) | 3. Testing |
+
 
 
 

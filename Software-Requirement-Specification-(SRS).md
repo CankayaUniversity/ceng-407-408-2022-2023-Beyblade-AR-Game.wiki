@@ -478,6 +478,11 @@ We advise utilizing phones with 2GB or more RAM for the best Beyblade AR Game ex
 At least 1 square meter of space is required to play Beyblade1999. This space is required for AR technology to scan. When Beyblade1999 is played for a long time, it can cause sleep disorders, posture disorders, stress and eye problems.
 
 
+| First Header  | Second Header |
+| a | b |
+| C  | dCell  |
+
+
 
 
 ---

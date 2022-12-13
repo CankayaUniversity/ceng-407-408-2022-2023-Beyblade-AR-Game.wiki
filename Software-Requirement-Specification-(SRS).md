@@ -479,9 +479,9 @@ At least 1 square meter of space is required to play Beyblade1999. This space is
 
 
 | First Header  | Second Header |
-| a | b |
-| C  | dCell  |
-
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 
 

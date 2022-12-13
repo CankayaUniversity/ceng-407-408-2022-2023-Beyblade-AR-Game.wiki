@@ -115,9 +115,9 @@ The project was to be developed using Scrum, an agile software development metho
 
 **Initial Step by Step Description:**
 
-Use Case Name : Start/Exit the Game
+| Use Case Name | Start/Exit the Game |
 
-Use Case Number : UC1
+| Use Case Number | UC1 |
 
 Authors : Doğa Düzgöl, Ayşe Öztan, Ahmet Faruk İloğlu, Erce Altun,Egemen Cengiz
 

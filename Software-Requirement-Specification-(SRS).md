@@ -121,9 +121,7 @@ The project was to be developed using Scrum, an agile software development metho
 | Overview | This use case captures a player of the system enters the game and exists.|
 | Pre-Condition| The player should have smart phone and download the game.|
 | Post Condition | The player logs in and out of game.|
-| Main Flow |
-|1- The player clicks on the game downloaded from Appstore or Google Play via the main menu. (A1)|
-| Pre-Condition| The player should have smart phone and download the game.|
+
 
 
 Typical Flow Description:

@@ -115,9 +115,9 @@ The project was to be developed using Scrum, an agile software development metho
 
 **Initial Step by Step Description:**
 
-| Use Case Name  | Start and Exit Game |
+| Use Case Name | Start and Exit Game |
 | Use Case Number | UC 1 |
-| Actors  | Players  |
+| Actors | Players |
 
 
 

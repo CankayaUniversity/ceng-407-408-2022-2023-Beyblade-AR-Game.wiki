@@ -107,6 +107,7 @@ The user interface will be worked on smart phones(iOS and Android).
 ###  Hardware Interfaces
 ###  Software Interfaces
 ###  Communication Interfaces
+The application will communicate with the server via HTTP protocol over internet.
 
 # Functional Requirements
 

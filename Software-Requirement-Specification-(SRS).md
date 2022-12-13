@@ -101,6 +101,9 @@ The project was to be developed using Scrum, an agile software development metho
 ## External Interface Requirements
 
 ###  User Interfaces
+
+The user interface will be worked on smart phones(iOS and Android).
+
 ###  Hardware Interfaces
 ###  Software Interfaces
 ###  Communication Interfaces

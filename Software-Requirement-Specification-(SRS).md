@@ -197,7 +197,7 @@ Post Condition: The player registers and logs in the game.
 * A4- If the player wants change his/her login information or log out, can change it from options ‘Account Settings’.
 
 ### Game Playing Use Case
-![image](https://user-images.githubusercontent.com/79843895/207247939-19ca4002-bff1-4653-90d5-c67967bb2421.png)
+![image](https://user-images.githubusercontent.com/79843895/207248781-621e16cc-5f74-4976-b3f8-e49926ff354f.png)
 
 
 

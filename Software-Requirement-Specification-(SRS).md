@@ -116,10 +116,6 @@ The application will communicate with the server via HTTP protocol over internet
 ![image](https://user-images.githubusercontent.com/79843895/205492609-6451df99-dc3c-4245-b523-0a1e1174d830.png)
 
 **Brief Description:** This use case shows the game entry and exit use case. If the player downloads the game to his/her phone from the Appstore or Google Play, he/she can open the game by clicking the game icon on the main menu of the phone. The player may or may not choose to play at his discretion. To leave the game, the player must click on the 'Exit' button.
-| Use Case Name  | Start and Exit Game |
-| ------------- | ------------- |
-| Actors  | Players  |
-|  Pre-Condition | The player should have smart phone and download the game.  |
 **Initial Step by Step Description:**
 
 Use Case Name: Start and Exit Game 
@@ -479,12 +475,6 @@ We advise utilizing phones with 2GB or more RAM for the best Beyblade AR Game ex
 
 ## Safety Requirement
 At least 1 square meter of space is required to play Beyblade1999. This space is required for AR technology to scan. When Beyblade1999 is played for a long time, it can cause sleep disorders, posture disorders, stress and eye problems.
-
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
 
 
 

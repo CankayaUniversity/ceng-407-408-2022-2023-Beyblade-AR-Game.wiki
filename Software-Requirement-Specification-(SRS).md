@@ -115,16 +115,16 @@ The project was to be developed using Scrum, an agile software development metho
 
 **Initial Step by Step Description:**
 
-| Use Case Name  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Use Case Name  | Start and Exit Game |
+| Use Case Number | UC 1 |
+| Actors  | Players  |
+| Overview | This use case captures a player of the system enters the game and exists.|
+| Pre-Condition| The player should have smart phone and download the game.|
+| Post Condition | The player logs in and out of game.|
+| Main Flow |
+|1- The player clicks on the game downloaded from Appstore or Google Play via the main menu. (A1)|
+| Pre-Condition| The player should have smart phone and download the game.|
 
-Authors : Doğa Düzgöl, Ayşe Öztan, Ahmet Faruk İloğlu, Erce Altun,Egemen Cengiz
-
-Actors: Players
-
-Overview: This use case captures a player of the system enters the game and exists. 
 
 Typical Flow Description:
 

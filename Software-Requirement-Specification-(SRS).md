@@ -101,13 +101,13 @@ The project was to be developed using Scrum, an agile software development metho
 ## External Interface Requirements
 
 ###  User Interfaces
-
 The user interface will be worked on smart phones(iOS and Android).
-
 ###  Hardware Interfaces
+We will use smart phones' camera sensor.
 ###  Software Interfaces
+We will use intellij, VS Code as editor and Unity.
 ###  Communication Interfaces
-The application will communicate with the server via HTTP protocol over internet.
+The application will communicate with the server via HTTP protocol over internet.?
 
 # Functional Requirements
 

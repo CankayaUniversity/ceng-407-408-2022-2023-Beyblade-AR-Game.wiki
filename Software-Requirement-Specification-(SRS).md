@@ -118,9 +118,7 @@ The project was to be developed using Scrum, an agile software development metho
 | Use Case Name  | Start and Exit Game |
 | Use Case Number | UC 1 |
 | Actors  | Players  |
-| Overview | This use case captures a player of the system enters the game and exists.|
-| Pre-Condition| The player should have smart phone and download the game.|
-| Post Condition | The player logs in and out of game.|
+
 
 
 

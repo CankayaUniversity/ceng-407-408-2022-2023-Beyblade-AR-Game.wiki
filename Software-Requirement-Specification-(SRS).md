@@ -115,11 +115,11 @@ The project was to be developed using Scrum, an agile software development metho
 
 **Initial Step by Step Description:**
 
-| Use Case Name | Start and Exit Game |
-| Use Case Number | UC 1 |
-| Actors | Players |
+Use Case Name: Start and Exit Game 
 
+Use Case Number: UC 1 
 
+Actors: Players 
 
 
 Typical Flow Description:
@@ -156,8 +156,6 @@ Post Condition: The player logs in and out of game.
 Use Case Name : Login & Register the Game
 
 Use Case Number : UC2
-
-Authors : Doğa Düzgöl, Ayşe Öztan, Ahmet Faruk İloğlu, Erce Altun,Egemen Cengiz
 
 Actors: Players
 
@@ -197,17 +195,14 @@ Post Condition: The player registers and logs in the game.
 ![image](https://user-images.githubusercontent.com/79843895/207248781-621e16cc-5f74-4976-b3f8-e49926ff354f.png)
 
 
+**Brief Description:** This use case shows single player and multiplayer game mode. In this game mode, the player who has downloaded and registered the game enters and starts the game. Before starting the game, he/she chooses 'noob' and 'pro' game difficulty modes. After started the game, the player can choose game skills. Also, the player can view game score. After the game is completed, the winner is given to the screen. The player can log out or continue with a new game again.
 
-
-**Brief Description:** This use case shows single player game mode. In this game mode, the player who has downloaded the game enters the game and clicks the 'Start Game' button, which belongs to the single-player mode. Before starting the game, he/she chooses 'noob' and 'pro' game difficulty modes. When he starts the game, the player chooses the Beyblade that suits his/her skills. In the game, the player can use the abilities according to his needs and see the game score shown by the system. After the game is completed, the winner is given to the screen. The player can log out or continue with a new game again.
 
 **Initial Step by Step Description:**
 
 Use Case Name : Single Player Mode
 
-Use Case Number : UC3
-
-Authors : Doğa Düzgöl, Ayşe Öztan, Ahmet Faruk İloğlu, Erce Altun,Egemen Cengiz
+Use Case Number : UC 3
 
 Actors: Players, AI
 
@@ -252,16 +247,11 @@ Post Condition: The player plays the game.
 
 ### Multiplayer Mode Use Case
 
-
-**Brief Description:** This use case show multiplayer game mode.In this game mode, the player who has downloaded the game enters the game and clicks the 'Join Room' button belonging to the multiplayer mode. When the player is ready to enter the game, he/she clicks the "I am ready to play" button or returns with the "Back" button if he/she is not ready. When the player starts the game, he/she chooses the Beyblade that suits him/her needs. In the game, they can use their abilities according to their needs and see the game score shown by the system. At the same time, they can send messages to each other with the opposing opponent. After the game is completed, the winner is given to the screen. The player can log out or continue with a new game again.
-
 **Initial Step by Step Description:**
 
 Use Case Name : Multi Player Mode
 
-Use Case Number : UC4
-
-Authors : Doğa Düzgöl, Ayşe Öztan, Ahmet Faruk İloğlu, Erce Altun,Egemen Cengiz
+Use Case Number : UC 4
 
 Actors: Players
 
@@ -328,9 +318,7 @@ Post Condition: The player plays the game.
 
 Use Case Name : Select Level 
 
-Use Case Number : UC5
-
-Authors : Doğa Düzgöl, Ayşe Öztan, Ahmet Faruk İloğlu, Erce Altun,Egemen Cengiz
+Use Case Number : UC 5
 
 Actors: Players, AI
 
@@ -366,9 +354,7 @@ Post Condition: The player selects the level of the game.
 
 Use Case Name : Select Skills 
 
-Use Case Number : UC6
-
-Authors : Doğa Düzgöl, Ayşe Öztan, Ahmet Faruk İloğlu, Erce Altun,Egemen Cengiz
+Use Case Number : UC 6
 
 Actors: Players, AI
 
@@ -405,9 +391,7 @@ Post Condition: The player selects the skills to use in the game.
 
 Use Case Name : Option
 
-Use Case Number : UC7
-
-Authors : Doğa Düzgöl, Ayşe Öztan, Ahmet Faruk İloğlu, Erce Altun,Egemen Cengiz
+Use Case Number : UC 7
 
 Actors: Players
 

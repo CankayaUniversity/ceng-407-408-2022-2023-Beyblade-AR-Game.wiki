@@ -196,8 +196,11 @@ Post Condition: The player registers and logs in the game.
 
 * A4- If the player wants change his/her login information or log out, can change it from options ‘Account Settings’.
 
-### Single Player Mode Use Case
-![image](https://user-images.githubusercontent.com/79843895/205494713-609216cf-f5c3-43c4-a592-4d82c3475a16.png)
+### Game Playing Use Case
+![image](https://user-images.githubusercontent.com/79843895/207247939-19ca4002-bff1-4653-90d5-c67967bb2421.png)
+
+
+
 
 **Brief Description:** This use case shows single player game mode. In this game mode, the player who has downloaded the game enters the game and clicks the 'Start Game' button, which belongs to the single-player mode. Before starting the game, he/she chooses 'noob' and 'pro' game difficulty modes. When he starts the game, the player chooses the Beyblade that suits his/her skills. In the game, the player can use the abilities according to his needs and see the game score shown by the system. After the game is completed, the winner is given to the screen. The player can log out or continue with a new game again.
 
@@ -251,7 +254,7 @@ Post Condition: The player plays the game.
 * A6- The player can continue with ‘Start Game’ button.
 
 ### Multiplayer Mode Use Case
-![image](https://user-images.githubusercontent.com/79843895/205495165-fd7d80e1-1d2e-4f1a-b738-45d8a9726f0c.png)
+
 
 **Brief Description:** This use case show multiplayer game mode.In this game mode, the player who has downloaded the game enters the game and clicks the 'Join Room' button belonging to the multiplayer mode. When the player is ready to enter the game, he/she clicks the "I am ready to play" button or returns with the "Back" button if he/she is not ready. When the player starts the game, he/she chooses the Beyblade that suits him/her needs. In the game, they can use their abilities according to their needs and see the game score shown by the system. At the same time, they can send messages to each other with the opposing opponent. After the game is completed, the winner is given to the screen. The player can log out or continue with a new game again.
 

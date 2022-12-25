@@ -31,6 +31,8 @@
 ### Activity Diagram
 
 ### Class Diagram
+![WhatsApp Image 2022-12-25 at 6 17 54 PM](https://user-images.githubusercontent.com/57298922/209473777-2dba7e21-9862-4f2a-a213-a5a8d075e0ad.jpeg)
+
 
 ## User Interface Design
 

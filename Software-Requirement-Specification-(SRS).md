@@ -2,7 +2,7 @@
 
 ---
 
-| Doğa DÜZGÖL, Ahmet Faruk İLOĞLU, Ayşe ÖZTAN, Egemen CENGİZ, Erce ALTUN|
+| Ahmet Faruk İLOĞLU, Ayşe ÖZTAN, Doğa DÜZGÖL, Egemen CENGİZ, Erce ALTUN |
 |---|
 | Department of Computer Engineering, Çankaya University |
 

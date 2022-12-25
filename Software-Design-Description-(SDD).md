@@ -62,10 +62,12 @@ In order to run single and multiplayer modes in our project, the user must choos
 ---
 
 ### Mode Selection
+![image](https://user-images.githubusercontent.com/57298922/209475575-9c8b2c9f-78d2-44d4-a149-8ff3abc97e13.png)
 
 
+### Singleplayer AI Difficulty Selection
+![image](https://user-images.githubusercontent.com/57298922/209476119-c80e14be-3ab5-4a35-a0ad-cc21d75147b0.png)
 
-### SinglePlayer Difficulty Selection
 
 ### Connection Status Page (Multiplayer)
 ![image](https://user-images.githubusercontent.com/57298922/209474351-749ae4c7-9392-4d3a-9d88-9ab38f171d7f.png)

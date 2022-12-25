@@ -69,6 +69,9 @@ In order to run single and multiplayer modes in our project, the user must choos
 ### Singleplayer AI Difficulty Selection
 ![image](https://user-images.githubusercontent.com/57298922/209476195-d7ceb886-3b28-4047-b752-f163ab466427.png)
 
+Users choose according to the difficulty level.
+
+---
 
 ### Connection Status Page (Multiplayer)
 ![image](https://user-images.githubusercontent.com/57298922/209474351-749ae4c7-9392-4d3a-9d88-9ab38f171d7f.png)
@@ -81,6 +84,8 @@ After the user selects the multiplayer mode and enters the user name, they are d
 
 ### Beyblade Selection
 ![image](https://user-images.githubusercontent.com/57298922/209474728-74a8a0c0-9710-4c10-8237-9b4146c452e2.png)
+
+Users choose from the Beyblades on the screen.
 
 ---
 

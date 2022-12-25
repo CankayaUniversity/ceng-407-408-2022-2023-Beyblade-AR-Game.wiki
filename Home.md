@@ -10,6 +10,7 @@ You can read all the documentation and follow the preparation process of our pro
 - [Literature Review (**LR**)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Literature-Review-(LR))
 - [Software Requirements Specification (**SRS**)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Software-Requirement-Specification-(SRS))
 - [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Project-Web-Page)
+- [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Software-Design-Description-(SDD))
 
 ## Team Members
 - [Ahmet Faruk İloğlu](https://github.com/Ahmetiloglu) - 201811036

@@ -26,9 +26,12 @@
 
 ## Architectural Design
 
-### Problem Description
-
 ### Technologies Used
+
+- Unity Engine version 2021.3.12. 
+- Jetbrains Rider IDE version 2022.2.3. We use Jetbrains Rider to be able to run our code on our game project.
+- C#. We use C# programming language for many mechanisms and workflow operations in our system.
+
 
 ### Activity Diagram
 

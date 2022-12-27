@@ -83,7 +83,7 @@ After the user selects the multiplayer mode and enters the user name, they are d
 ---
 
 ### Beyblade Selection
-![image](https://user-images.githubusercontent.com/57298922/209474728-74a8a0c0-9710-4c10-8237-9b4146c452e2.png)
+![image](https://user-images.githubusercontent.com/57298922/209653405-4c5a5242-ec58-43e2-8c46-91af9235745b.png)
 
 Users choose from the Beyblades on the screen.
 

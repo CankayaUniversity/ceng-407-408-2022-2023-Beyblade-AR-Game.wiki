@@ -36,6 +36,12 @@ In our project, it is aimed to develop the strategic Beyblade game played on the
 
 ## Overview of This Document
 
+The document consists of 3 main titles.
+
+The first title gives information about the architecrural design, such as technology used, activity and class diagrams.
+The second title contains user interface design.
+The last title contains requirement matrix.
+
 ## Motivation
 
 # System Design

@@ -38,13 +38,16 @@ In our project, it is aimed to develop the strategic Beyblade game played on the
 
 The document consists of 3 main titles.
 
-The first title gives information about the architecrural design, such as technology used, activity and class diagrams.
+* The first title gives information about the architecrural design, such as technology used, activity and class diagrams.
 
-The second title contains user interface design.
+* The second title contains user interface design.
 
-The last title contains requirement matrix.
+* The last title contains requirement matrix.
 
 ## Motivation
+
+We are a group of senior students in the computer engineering department that are enthusiastic in gaming and augmented reality technology. For a deeper grasp of the gaming industry, our crew has attended online courses on creative game creation and reviewed documentation. Our goal was to bring together artificial intelligence, augmented reality, and gaming. To create our project, we have decided to use the Unity game engine, with which all of the group members are already familiar or have an interest. We have obtained augmented reality technology, and we will use Intellij with VS Code as the editor.
+
 
 # System Design
 ---

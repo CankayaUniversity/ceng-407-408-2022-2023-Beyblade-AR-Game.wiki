@@ -14,9 +14,25 @@ Strategy games or strategy games are games in which the casual and often autonom
 
 ## Purpose of This Document
 
+In this project, our aim is to revive and develop the nostalgic Beyblade game with artificial intelligence and multiplayer using augmented reality. This strategic game will bring people of all ages back to the past and offer a competitive game experience. While doing the project, we design it to meet various software requirements such as Artificial Intelligence, Game Engine Physics and Augmented Reality for our game. In single-game mode, the user plays against the AI, and the AI uses damage against the user according to the user's skill usage or at his own will. In multiplayer mode, people launch their Beyblades and fight in real-time. This SDD document contains arcihtectural design such as class and activity diagrams,user interface design and ?
+
 ## Scope of the Project
 
+In our project, it is aimed to develop the strategic Beyblade game played on the arena, which we place on a 3D virtual plane integrated into the real world. Our project can be played both in single and multiplayer. In the single-player game, the difficulty of the game can be adjusted so that the artificial intelligence will fight the user accordingly. The AI ​​will use damage against the user according to the user's skill usage or at his own will. In multiplayer, players will be able to join the same lobby and play against each other. We will combine multiple engineering disciplines to address these applications. Since our game has both single and multiplayer features, we will learn the use of artificial intelligence and networking for game engines. We will use the Unity artificial intelligence library and algorithms when designing the opponent's brain, and we will use the Unity Photon Network tool and algorithms for multi-game lobbies and connections. Our target audience in this project is those who are interested in the world of augmented reality and metaverse and also want to have a strategic gaming experience. Thanks to the user-based design principles, people will enjoy playing the game without any difficulties from the moment they enter the game.
+
 ## Glossary (Definitions, Acronyms, and Abbreviations)
+
+| Term | Definition |
+| --- | --- |
+| Player | The person who plays the game. |
+| Unity 3D | A cross-platform game engine developed by Unity Technologies. |
+| C# | It is a widely used programming language for website applications, desktop applications, and game creation in general. |
+| Augmented Reality (AR) | It is the manipulation and augmentation of reality by the computer. |
+| Singleplayer | A game mode in which only one player plays the game. |
+| Multiplayer | A game mode in which many players play the game. |
+| Artificial Intelligence (AI) | The ability of a computer or computer-controlled robot to perform tasks often associated with intelligent beings. |
+| Game Engine | Software framework designed for the development of video games. |
+| Agile Software | It is a specific approach to project management used in software development. |
 
 ## Overview of This Document
 

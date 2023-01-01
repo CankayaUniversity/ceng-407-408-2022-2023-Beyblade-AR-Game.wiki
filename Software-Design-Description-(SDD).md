@@ -61,8 +61,6 @@ We are a group of senior students in the computer engineering department that ar
 - C#. We use C# programming language for many mechanisms and workflow operations in our system.
 - ARCore / ARKit Framework for implementing Augmented Reality.
 
-### Data Flow Diagram
-
 
 ### Activity Diagram
 ![Sdd-ActivityDiagram](https://user-images.githubusercontent.com/79864499/209709019-515a5865-9a6f-4b66-84b3-5dd747bab7ad.jpg)

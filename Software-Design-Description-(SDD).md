@@ -61,6 +61,8 @@ We are a group of senior students in the computer engineering department that ar
 - C#. We use C# programming language for many mechanisms and workflow operations in our system.
 - ARCore / ARKit Framework for implementing Augmented Reality.
 
+### Data Flow Diagram
+
 
 ### Activity Diagram
 ![Sdd-ActivityDiagram](https://user-images.githubusercontent.com/79864499/209709019-515a5865-9a6f-4b66-84b3-5dd747bab7ad.jpg)
@@ -68,6 +70,8 @@ We are a group of senior students in the computer engineering department that ar
 
 ### Class Diagram
 ![image](https://user-images.githubusercontent.com/57298922/209473874-957a16c5-e5c8-41dc-9b21-d4a00f618a93.png)
+
+### Sequence Diagram
 
 
 ## User Interface Design
@@ -135,9 +139,6 @@ After the user connects to the server, s/he is automatically directed to one of 
 
 Screen showing in-game score data and a replay button when the player or players' game is over
 
----
-
-# Requirements Matrix
 ---
 
 # References

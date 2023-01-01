@@ -1,4 +1,4 @@
-# 🕹️ Welcome to CENG-407-408-2022-2023-Beyblade-AR-Game Wiki!
+# 🕹️ Welcome to CENG-407-408-2022-2023-Beiburedo Wiki!
 
 ---
 

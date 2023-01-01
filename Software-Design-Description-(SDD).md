@@ -72,6 +72,7 @@ We are a group of senior students in the computer engineering department that ar
 ![image](https://user-images.githubusercontent.com/57298922/209473874-957a16c5-e5c8-41dc-9b21-d4a00f618a93.png)
 
 ### Sequence Diagram
+![Sequance Diagram](https://user-images.githubusercontent.com/79864499/210175349-3f553973-a299-4060-8d33-7d9089649de4.jpg)
 
 
 ## User Interface Design

@@ -82,7 +82,7 @@ In this section, we will state our designs for possible use cases and explain wh
 ---
 
 ### Home Page
-![image](https://user-images.githubusercontent.com/57298922/209474914-8c2709cc-6908-49e4-886e-f2917a156954.png)
+![image](https://user-images.githubusercontent.com/57298922/210175176-240ed1c3-c40e-458d-8133-35654b4f1de3.png)
 
 ---
 

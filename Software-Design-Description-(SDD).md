@@ -140,8 +140,5 @@ Screen showing in-game score data and a replay button when the player or players
 
 ---
 
-# References
----
-
 
 

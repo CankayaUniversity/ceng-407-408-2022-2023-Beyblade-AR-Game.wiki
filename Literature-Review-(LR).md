@@ -74,7 +74,7 @@ Unity provides three programming languages to its developers: Boo, C#, and Unity
 ### Unity Animations
 Animation features in Unity include retargetable animations, complete runtime control over animation weights, event calling from within the animation playback, complex state machine hierarchies and transitions, blend shapes for facial animations, and many more. In addition, the Animator widget in Unity contains elements that we choose the order of the animations and how, where, and when they play. [13]
 
-## Why are we using C# for scripting in our project?
+### Why are we using C# for scripting in our project?
 C# is the more popular programming language than the other 2 languages used to create games in the Unity game engine. The C# scripts that power Unity and control every function of the engine are stored in code files. Scripts are still the best way to add unique interactions and actions to a game environment, despite the fact that many new tools now exist that enable developers to create games without them. Since C# can be implemented more easily and more effectively with an object-oriented program, we decided to script our game with C#. [12]
 
 ![image](https://user-images.githubusercontent.com/57298922/201360253-a9c829bd-8c7e-4ead-9d7e-c301049d6b9a.png)

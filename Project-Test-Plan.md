@@ -1,1 +1,107 @@
-# Test Plan, Test Design Specifications and Test Cases for Beiburedo AR Game
+
+# Test Plan, Test Design Specifications, and Test Cases for Beiburedo AR Game
+
+## 1. INTRODUCTION
+
+### 1.1 Version Control
+
+Version No | Description of Changes | Date
+-- | -- | --
+1.0 | First Version | 13 March, 2023
+
+### 1.2 Overview
+The user interface, controls, and game mechanics specified in the SRS document in this document will be tested.
+
+### 1.3 Scope
+This document contains the test plan of the use cases. In this document, we have provided information on what our test criteria will be and how we will apply them.
+
+### 1.4 Terminology
+
+Term | Definition
+-- | --
+AI | Artificial Intelligence
+GUI | Graphical User Interface
+MPM | Multiplayer Mode
+PUN | Photon Networking
+SPM | Single Player Mode
+SRS | Software Requirements Specification
+SDD | Software Design Document
+TC | Test Case
+TP | Test Plan
+
+## 2. FEATURES TO BE TESTED
+In this section, we will provide general information about the features to be tested
+
+### 2.1 Graphical User Interface (GUI)
+The graphical user interface is used in this project and consists of four main parts. These are singleplayer mode, multiplayer mode, customization, and options. The player interacts with the game through the interface. The interface includes components such as text, buttons, and an input area.
+
+### 2.2 Multiplayer Mode (MPM)
+This part includes test cases and a test plan for Multiplayer Mode. The multiplayer mode has objects like other players and interfaces like the main menu. These requirements will be tested later in the document. 
+
+### 2.3 Augmented Reality Implementation (ARI)
+This part includes test cases and a test plan for Augmented Reality Implementation. The augmented reality implementation has an interactive experience that combines the real world and computer-generated content. These requirements will be tested later in the document. 
+
+## 3. FEATURES NOT TO BE TESTED
+Singleplayer mode has not been tested because AI isn't implemented yet.
+
+## 4. ITEM PASS/FAIL CRITERIA
+All medium and high-priority criteria that pass and fail in the project, are explained briefly. Details about these criteria can be found in the following part.
+
+### 4.1 Exit Criteria
+● 100% of the test cases are executed
+
+● 90% of the test cases passed
+
+● All High and Medium Priority test cases passed
+
+## 5. REFERENCES
+- [Software Requirements Specification (SRS)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Software-Requirement-Specification-(SRS))
+
+- [Software Design Description (SDD)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Software-Design-Description-(SDD))
+
+## 6. TEST DESIGN SPECIFICATIONS
+
+### 6.1 Graphical User Interface (GUI)
+#### 6.1.1 Subfeatures to be tested
+
+##### 6.1.1.1 Login Button (GUI.LGN_BTN)
+When the player enters any name and clicks the login button, player goes to the main menu.
+
+##### 6.1.1.2 Quick Match Button (GUI.QM_BTN)
+Players can go to the mode selection menu.
+
+##### 6.1.1.3 Play Multiplayer Mode (GUI.PMP_MOD)
+Players play the multiplayer mode by clicking this button.
+
+##### 6.1.1.4 Swipe Left Button (GUI.SL_BTN)
+Players swipe to the left to select the beyblade.
+
+##### 6.1.1.5 Swipe Right Button (GUI.SR_BTN)
+Players swipe to the right to select the beyblade.
+
+##### 6.1.1.6 Back Button (GUI.BCK_BTN)
+Players can go back to the lobby.
+
+##### 6.1.1.7 Select Button (GUI.SLC_BTN)
+Players selects the beyblade in the middle of the screen.
+
+#### 6.1.1.8 Re-Select Button (GUI.RES_BTN)
+Players can change their beyblade after selecting a beyblade.
+
+#### 6.1.1.9 Battle Button (GUI.BTL_BTN)
+Players enters beyblade arena environment.
+
+#### 6.1.1.10 Quit Match Button (GUI.QM_BTN)
+Players can go back to the lobby.
+
+#### 6.1.1.11 Arena Scale Slider (GUI.ASS_SLD)
+Players can change the size of battle arena.
+
+#### 6.1.1.11 Place Button (GUI.PLC_BTN)
+Players can place the battle arena into the real-life space.
+
+
+
+
+
+

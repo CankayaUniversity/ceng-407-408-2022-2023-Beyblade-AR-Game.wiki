@@ -70,7 +70,7 @@ When the player enters any name and clicks the login button, player goes to the 
 ##### 6.1.1.2 Quick Match Button (GUI.QM_BTN)
 Players can go to the mode selection menu.
 
-##### 6.1.1.3 Play Multiplayer Mode (GUI.PMP_MOD)
+##### 6.1.1.3 Play Multiplayer Mode (GUI.MPL_MOD)
 Players play the multiplayer mode by clicking this button.
 
 ##### 6.1.1.4 Swipe Left Button (GUI.SL_BTN)
@@ -114,6 +114,20 @@ TC ID | REQUIREMENTS | PRIORITY | CASES DESCRIPTION
 -- | -- | -- | -- | 
 GUI.LGN_BTN | ? | H | The player is taken to the main menu after entering any name and pressing the login button.
 GUI.QM_BTN | ? | M | The mode selection menu is accessible to users.
+# table in devamı getirilecek ??????????????????????????
 
+## 6.2 Multiplayer (MPL)
 
+### 6.2.1  Subfeatures to be tested
+
+#### 6.2.1.1 Play Beyblade with Joystick (MPL_MOD.JOY)
+The player can play the current multiplayer scene in the battle arena with joystick movements.
+
+TC ID | REQUIREMENTS | PRIORITY | CASES DESCRIPTION
+-- | -- | -- | -- | 
+MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current multiplayer scene in the battle arena.
+
+# 6. DETAILED TEST CASES (bütün butonların test case i 6.1 ve 6.2 deki tüm özellikler [joystick ve butonlar])
+
+# ??????????????????????????
 

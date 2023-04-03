@@ -111,10 +111,9 @@ Players can join a random lobby created by Photon.
 
 #### 6.1.2 GUI Test Cases
 TC ID | REQUIREMENTS | PRIORITY | CASES DESCRIPTION
--- | --
-TC ID | REQUIREMENTS | PRIORITY | CASES DESCRIPTION
-
-
+-- | -- | -- | -- | 
+GUI.LGN_BTN | ? | H | The player is taken to the main menu after entering any name and pressing the login button.
+GUI.QM_BTN | ? | M | The mode selection menu is accessible to users.
 
 
 

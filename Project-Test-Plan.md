@@ -94,12 +94,25 @@ Players enters beyblade arena environment.
 #### 6.1.1.10 Quit Match Button (GUI.QM_BTN)
 Players can go back to the lobby.
 
-#### 6.1.1.11 Arena Scale Slider (GUI.ASS_SLD)
+#### 6.1.1.11 Adjust AR Environment Mode (GUI.AEM_MOD)
+Players adjust the environment of augmented reality.
+
+#### 6.1.1.12 Arena Scale Slider (GUI.ASS_SLD)
 Players can change the size of battle arena.
 
-#### 6.1.1.11 Place Button (GUI.PLC_BTN)
+#### 6.1.1.13 Place Button (GUI.PLC_BTN)
 Players can place the battle arena into the real-life space.
 
+#### 6.1.1.14 Adjust Button (GUI.ADJ_BTN)
+Players can go back to the Adjust AR Environment Mode menu.
+
+#### 6.1.1.15 Search for Games Button (GUI.SFG_BTN)
+Players can join a random lobby created by Photon.
+
+#### 6.1.2 GUI Test Cases
+TC ID | REQUIREMENTS | PRIORITY | CASES DESCRIPTION
+-- | --
+TC ID | REQUIREMENTS | PRIORITY | CASES DESCRIPTION
 
 
 

@@ -144,6 +144,7 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 
 | TC ID | ? |
 | :--- | --- |
+| :--- |
 | Purpose | ? |
 | Requirements | ? |
 

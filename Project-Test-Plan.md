@@ -141,10 +141,10 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 
 # ??????????????????????????
 # 6. DETAILED TEST CASES (bütün butonların test case i 6.1 ve 6.2 deki tüm özellikler [joystick ve butonlar])
-TC ID | REQUIREMENTS | PRIORITY | CASES DESCRIPTION
--- | -- 
--- |
--- |
+TC ID | REQUIREMENTS 
+-- | -- |
+-- | -- |
+-- | -- |
 
 
 GUI.LGN_BTN | ? | H | The player is taken to the main menu after entering any name and pressing the login button.

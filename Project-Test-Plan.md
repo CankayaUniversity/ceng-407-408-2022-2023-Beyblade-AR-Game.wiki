@@ -140,8 +140,9 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 
 
 # ??????????????????????????
-# 6. DETAILED TEST CASES (bütün butonların test case i 6.1 ve 6.2 deki tüm özellikler [joystick ve butonlar])
+# 7. DETAILED TEST CASES (bütün butonların test case i 6.1 ve 6.2 deki tüm özellikler [joystick ve butonlar])
 
+## 7.1 
 | TC ID | ? |
 | :--- | :--- |
 | Purpose | ? |
@@ -152,6 +153,177 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Setup | ? |
 | Procedure | ? |
 | Cleanup | ? |
+
+
+## 7.2 
+| TC ID | ? |
+| :--- | :--- |
+| Purpose | ? |
+| Requirements | ? |
+| Priority | ? |
+| Estimated Time Needed | ? |
+| Dependency | ? |
+| Setup | ? |
+| Procedure | ? |
+| Cleanup | ? |
+
+## 7.3
+| TC ID | ? |
+| :--- | :--- |
+| Purpose | ? |
+| Requirements | ? |
+| Priority | ? |
+| Estimated Time Needed | ? |
+| Dependency | ? |
+| Setup | ? |
+| Procedure | ? |
+| Cleanup | ? |
+
+## 7.4 
+| TC ID | ? |
+| :--- | :--- |
+| Purpose | ? |
+| Requirements | ? |
+| Priority | ? |
+| Estimated Time Needed | ? |
+| Dependency | ? |
+| Setup | ? |
+| Procedure | ? |
+| Cleanup | ? |
+
+## 7.5 
+| TC ID | ? |
+| :--- | :--- |
+| Purpose | ? |
+| Requirements | ? |
+| Priority | ? |
+| Estimated Time Needed | ? |
+| Dependency | ? |
+| Setup | ? |
+| Procedure | ? |
+| Cleanup | ? |
+
+## 7.6
+| TC ID | ? |
+| :--- | :--- |
+| Purpose | ? |
+| Requirements | ? |
+| Priority | ? |
+| Estimated Time Needed | ? |
+| Dependency | ? |
+| Setup | ? |
+| Procedure | ? |
+| Cleanup | ? |
+
+## 7.7 
+| TC ID | ? |
+| :--- | :--- |
+| Purpose | ? |
+| Requirements | ? |
+| Priority | ? |
+| Estimated Time Needed | ? |
+| Dependency | ? |
+| Setup | ? |
+| Procedure | ? |
+| Cleanup | ? |
+
+## 7.8 
+| TC ID | ? |
+| :--- | :--- |
+| Purpose | ? |
+| Requirements | ? |
+| Priority | ? |
+| Estimated Time Needed | ? |
+| Dependency | ? |
+| Setup | ? |
+| Procedure | ? |
+| Cleanup | ? |
+
+## 7.9 
+| TC ID | ? |
+| :--- | :--- |
+| Purpose | ? |
+| Requirements | ? |
+| Priority | ? |
+| Estimated Time Needed | ? |
+| Dependency | ? |
+| Setup | ? |
+| Procedure | ? |
+| Cleanup | ? |
+
+## 7.10 
+| TC ID | ? |
+| :--- | :--- |
+| Purpose | ? |
+| Requirements | ? |
+| Priority | ? |
+| Estimated Time Needed | ? |
+| Dependency | ? |
+| Setup | ? |
+| Procedure | ? |
+| Cleanup | ? |
+
+## 7.11 
+| TC ID | ? |
+| :--- | :--- |
+| Purpose | ? |
+| Requirements | ? |
+| Priority | ? |
+| Estimated Time Needed | ? |
+| Dependency | ? |
+| Setup | ? |
+| Procedure | ? |
+| Cleanup | ? |
+
+## 7.12 
+| TC ID | ? |
+| :--- | :--- |
+| Purpose | ? |
+| Requirements | ? |
+| Priority | ? |
+| Estimated Time Needed | ? |
+| Dependency | ? |
+| Setup | ? |
+| Procedure | ? |
+| Cleanup | ? |
+
+## 7.13
+| TC ID | ? |
+| :--- | :--- |
+| Purpose | ? |
+| Requirements | ? |
+| Priority | ? |
+| Estimated Time Needed | ? |
+| Dependency | ? |
+| Setup | ? |
+| Procedure | ? |
+| Cleanup | ? |
+
+## 7.14 
+| TC ID | ? |
+| :--- | :--- |
+| Purpose | ? |
+| Requirements | ? |
+| Priority | ? |
+| Estimated Time Needed | ? |
+| Dependency | ? |
+| Setup | ? |
+| Procedure | ? |
+| Cleanup | ? |
+
+## 7.15 
+| TC ID | ? |
+| :--- | :--- |
+| Purpose | ? |
+| Requirements | ? |
+| Priority | ? |
+| Estimated Time Needed | ? |
+| Dependency | ? |
+| Setup | ? |
+| Procedure | ? |
+| Cleanup | ? |
+
+
 
 
 

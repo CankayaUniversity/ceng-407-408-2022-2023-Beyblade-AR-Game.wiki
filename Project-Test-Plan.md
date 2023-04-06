@@ -238,111 +238,112 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 
 
 
-## 7.8 
-| TC ID | ? |
+## 7.8 GUI.RES_BTN
+| TC ID | GUI.RES_BTN |
 | :--- | :--- |
-| Purpose | ? |
+| Purpose | Players can change their beyblade after selecting a beyblade. |
 | Requirements | ? |
-| Priority | ? |
-| Estimated Time Needed | ? |
-| Dependency | ? |
-| Setup | ? |
-| Procedure | ? |
-| Cleanup | ? |
+| Priority | M |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.SLC_BTN should be passed. |
+| Setup | None |
+| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. *[A04] Select Button pressed. |
+| Cleanup | Return to the main menu. |
 
-## 7.9 
-| TC ID | ? |
+
+
+## 7.9 GUI.BTL_BTN
+| TC ID | GUI.BTL_BTN |
 | :--- | :--- |
-| Purpose | ? |
+| Purpose | Players enters beyblade arena environment. |
 | Requirements | ? |
-| Priority | ? |
-| Estimated Time Needed | ? |
-| Dependency | ? |
-| Setup | ? |
-| Procedure | ? |
-| Cleanup | ? |
+| Priority | M |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.SLC_BTN should be passed. |
+| Setup | None |
+| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. *[A04] Select Button pressed. |
+| Cleanup | Return to the main menu. |
 
-## 7.10 
-| TC ID | ? |
+
+
+## 7.10 GUI.QM_BTN
+| TC ID | GUI.QM_BTN |
 | :--- | :--- |
-| Purpose | ? |
+| Purpose | Players can go back to the lobby. |
 | Requirements | ? |
-| Priority | ? |
-| Estimated Time Needed | ? |
-| Dependency | ? |
-| Setup | ? |
-| Procedure | ? |
-| Cleanup | ? |
+| Priority | M |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.BTL_BTN should be passed. |
+| Setup | None |
+| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. *[A04] Select Button pressed. *[A05] Battle Button pressed.|
+| Cleanup | Return to the main menu. |
 
-## 7.11 
-| TC ID | ? |
+
+## 7.11 GUI.AEM_MOD
+| TC ID | GUI.AEM_MOD |
 | :--- | :--- |
-| Purpose | ? |
+| Purpose | Players adjust the environment of augmented reality. |
 | Requirements | ? |
-| Priority | ? |
-| Estimated Time Needed | ? |
-| Dependency | ? |
-| Setup | ? |
-| Procedure | ? |
-| Cleanup | ? |
+| Priority | M |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.BTL_BTN should be passed. |
+| Setup | None |
+| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. *[A04] Select Button pressed. *[A05] Battle Button pressed.|
+| Cleanup | Return to the main menu. |
 
-## 7.12 
-| TC ID | ? |
+
+## 7.12 GUI.ASS_SLD
+| TC ID | GUI.ASS_SLD |
 | :--- | :--- |
-| Purpose | ? |
+| Purpose | Players can change the size of battle arena. |
 | Requirements | ? |
-| Priority | ? |
-| Estimated Time Needed | ? |
-| Dependency | ? |
-| Setup | ? |
-| Procedure | ? |
-| Cleanup | ? |
+| Priority | M |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.BTL_BTN should be passed. |
+| Setup | None |
+| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. *[A04] Select Button pressed. *[A05] Battle Button pressed.|
+| Cleanup | Return to the main menu. |
 
-## 7.13
-| TC ID | ? |
+
+
+
+## 7.13 GUI.PLC_BTN
+| TC ID | GUI.PLC_BTN |
 | :--- | :--- |
-| Purpose | ? |
+| Purpose | Players can place the battle arena into the real-life space. |
 | Requirements | ? |
-| Priority | ? |
-| Estimated Time Needed | ? |
-| Dependency | ? |
-| Setup | ? |
-| Procedure | ? |
-| Cleanup | ? |
+| Priority | M |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.BTL_BTN should be passed. |
+| Setup | None |
+| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. *[A04] Select Button pressed. *[A05] Battle Button pressed.|
+| Cleanup | Return to the main menu. |
 
-## 7.14 
-| TC ID | ? |
+
+
+## 7.14 GUI.ADJ_BTN
+| TC ID | GUI.ADJ_BTN |
 | :--- | :--- |
-| Purpose | ? |
+| Purpose | Players can go back to the Adjust AR Environment Mode menu.|
 | Requirements | ? |
-| Priority | ? |
-| Estimated Time Needed | ? |
-| Dependency | ? |
-| Setup | ? |
-| Procedure | ? |
-| Cleanup | ? |
+| Priority | M |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.AEM_BTN should be passed. |
+| Setup | None |
+| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. *[A04] Select Button pressed. *[A05] Battle Button pressed.*[A05] AR Environment Mode passed.|
+| Cleanup | Return to the main menu. |
 
-## 7.15 
-| TC ID | ? |
+
+## 7.15 GUI.SFG_BTN
+| TC ID | GUI.SFG_BTN |
 | :--- | :--- |
-| Purpose | ? |
+| Purpose | Players can join a random lobby created by Photon.|
 | Requirements | ? |
-| Priority | ? |
-| Estimated Time Needed | ? |
-| Dependency | ? |
-| Setup | ? |
-| Procedure | ? |
-| Cleanup | ? |
+| Priority | M |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.BTL_BTN should be passed. |
+| Setup | None |
+| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. *[A04] Select Button pressed. *[A05] Battle Button pressed.|
+| Cleanup | Return to the main menu. |
 
-
-
-
-
-
-
-
-
-
-
-# ??????????????????????????
 

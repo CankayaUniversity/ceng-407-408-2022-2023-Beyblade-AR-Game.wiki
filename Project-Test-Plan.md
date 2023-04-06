@@ -141,11 +141,11 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 
 # ??????????????????????????
 # 6. DETAILED TEST CASES (bütün butonların test case i 6.1 ve 6.2 deki tüm özellikler [joystick ve butonlar])
-TC ID |  |
-Purpose |  |
+TC ID | avf |
+Purpose | sfs |
 Requirements | -- |
--- | -- |
--- | -- |
+Priority | -- |
+Estimated Time Needed | -- |
 -- | -- |
 -- | -- |
 

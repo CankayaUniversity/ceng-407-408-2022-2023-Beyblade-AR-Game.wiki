@@ -151,7 +151,7 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Estimated Time Needed | 2 Minutes? |
 | Dependency | None |
 | Setup | None |
-| Procedure | <ul><li>[A01] Open the game </li><li>asd</li></ul>
+| Procedure | <ul><li>[A01] Open the game </li></ul>
 | Cleanup | Exit the game. |
 
 
@@ -164,7 +164,7 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Estimated Time Needed | 2 Minutes? |
 | Dependency | GUI.LGN_BTN should be passed |
 | Setup | None |
-| Procedure | * [A01] Open the game * [A02] Login the game |
+| Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li></ul>  |
 | Cleanup | Return main menu. |
 
 
@@ -177,7 +177,7 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.QM_BTN should be passed |
 | Setup | None |
-| Procedure | * [A01] Open the game * [A02] Login the game * [A03] Press Quick Match Button  |
+| Procedure |  <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Press Quick Match Button</li></ul>   |
 | Cleanup | Return to the main menu. |
 
 
@@ -191,7 +191,7 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.MPL_MOD should be passed(Single Player button will be added)|
 | Setup | None |
-| Procedure | * [A01] Open the game * [A02] Login the game * [A03] Press Quick Match Button * [A03] Press Multipler/Single Player Button |
+| Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Press Quick Match Button</li><li>[A04] Press Multipler/Single Player Button  </li>  </ul> |
 | Cleanup | Return to the main menu. |
 
 
@@ -204,7 +204,8 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.MPL_MOD should be passed(Single Player button will be added) |
 | Setup | None |
-| Procedure | * [A01] Open the game * [A02] Login the game * [A03] Press Quick Match Button * [A03] Press Multipler/Single Player Button |
+| Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Press Quick Match Button</li><li>[A04] Press Multipler/Single Player Button  </li></ul> |
+
 | Cleanup | Return to the main menu. |
 
 
@@ -219,7 +220,7 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.LGN_BTN should be passed. |
 | Setup | None |
-| Procedure | * [A01] Open the game * [A02] Login the game |
+| Procedure |  <ul><li>[A01] Open the game </li><li>[A02] Login the game</li></ul>  |
 | Cleanup | Return to the main menu. |
 
 
@@ -233,7 +234,7 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.MPL_MOD should be passed.(Single player will be added) |
 | Setup | None |
-| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. |
+| Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Multiplayer/SinglePlayer selected</li></ul>  |
 | Cleanup | Return to the main menu. |
 
 
@@ -247,7 +248,7 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.SLC_BTN should be passed. |
 | Setup | None |
-| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. *[A04] Select Button pressed. |
+| Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Multiplayer/SinglePlayer selected</li><li>[A04] Select Button pressed.</li></ul> |
 | Cleanup | Return to the main menu. |
 
 
@@ -261,7 +262,7 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.SLC_BTN should be passed. |
 | Setup | None |
-| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. *[A04] Select Button pressed. |
+| Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Multiplayer/SinglePlayer selected</li><li>[A04] Select Button pressed.</li></ul> |
 | Cleanup | Return to the main menu. |
 
 
@@ -275,7 +276,7 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.BTL_BTN should be passed. |
 | Setup | None |
-| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. *[A04] Select Button pressed. *[A05] Battle Button pressed.|
+| Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Multiplayer/SinglePlayer selected</li><li>[A04] Select Button pressed.</li><li> [A05] Battle Button pressed.</li></ul> |
 | Cleanup | Return to the main menu. |
 
 
@@ -288,7 +289,7 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.BTL_BTN should be passed. |
 | Setup | None |
-| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. *[A04] Select Button pressed. *[A05] Battle Button pressed.|
+| Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Multiplayer/SinglePlayer selected</li><li>[A04] Select Button pressed.</li><li> [A05] Battle Button pressed.</li></ul> |
 | Cleanup | Return to the main menu. |
 
 
@@ -301,7 +302,7 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.BTL_BTN should be passed. |
 | Setup | None |
-| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. *[A04] Select Button pressed. *[A05] Battle Button pressed.|
+| Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Multiplayer/SinglePlayer selected</li><li>[A04] Select Button pressed.</li><li> [A05] Battle Button pressed.</li></ul> |
 | Cleanup | Return to the main menu. |
 
 
@@ -316,7 +317,7 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.BTL_BTN should be passed. |
 | Setup | None |
-| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. *[A04] Select Button pressed. *[A05] Battle Button pressed.|
+| Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Multiplayer/SinglePlayer selected</li><li>[A04] Select Button pressed.</li><li> [A05] Battle Button pressed.</li></ul> |
 | Cleanup | Return to the main menu. |
 
 
@@ -330,7 +331,7 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.AEM_BTN should be passed. |
 | Setup | None |
-| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. *[A04] Select Button pressed. *[A05] Battle Button pressed.*[A05] AR Environment Mode passed.|
+| Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Multiplayer/SinglePlayer selected</li><li>[A04] Select Button pressed.</li><li> [A05] Battle Button pressed.</li><li>[A06] AR Environment Mode passed.</li></ul>|
 | Cleanup | Return to the main menu. |
 
 
@@ -343,7 +344,7 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.BTL_BTN should be passed. |
 | Setup | None |
-| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. *[A04] Select Button pressed. *[A05] Battle Button pressed.|
+| Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Multiplayer/SinglePlayer selected</li><li>[A04] Select Button pressed.</li><li> [A05] Battle Button pressed.</li></ul> |
 | Cleanup | Return to the main menu. |
 
 

@@ -109,6 +109,7 @@ Players can go back to the Adjust AR Environment Mode menu.
 #### 6.1.1.15 Search for Games Button (GUI.SFG_BTN)
 Players can join a random lobby created by Photon.
 
+#?????
 ### 6.1.2 GUI Test Cases
 TC ID | REQUIREMENTS | PRIORITY | CASES DESCRIPTION
 -- | -- | -- | -- | 

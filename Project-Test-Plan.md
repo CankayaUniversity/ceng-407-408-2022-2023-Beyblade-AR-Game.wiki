@@ -145,87 +145,98 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 ## 7.1 GUI.LGN_BTN
 | TC ID | GUI.LGN_BTN |
 | :--- | :--- |
-| Purpose | The button whihc enables the player to enter the game. |
+| Purpose | The button which enables the player to enter the game. |
 | Requirements | ? |
 | Priority | H |
 | Estimated Time Needed | 2 Minutes? |
 | Dependency | None |
 | Setup | None |
 | Procedure | * [A01] Open the game|
-| Cleanup | Exit single player mode |
+| Cleanup | Exit the game. |
 
 
-## 7.2 
-| TC ID | ? |
+## 7.2 GUI.QM_BTN
+| TC ID | GUI.QM_BTN |
 | :--- | :--- |
-| Purpose | ? |
+| Purpose | Players can go to the mode selection menu. |
 | Requirements | ? |
-| Priority | ? |
-| Estimated Time Needed | ? |
-| Dependency | ? |
-| Setup | ? |
-| Procedure | ? |
-| Cleanup | ? |
+| Priority | M |
+| Estimated Time Needed | 2 Minutes? |
+| Dependency | GUI.LGN_BTN should be passed |
+| Setup | None |
+| Procedure | * [A01] Open the game * [A02] Login the game |
+| Cleanup | Return main menu. |
 
-## 7.3
-| TC ID | ? |
-| :--- | :--- |
-| Purpose | ? |
-| Requirements | ? |
-| Priority | ? |
-| Estimated Time Needed | ? |
-| Dependency | ? |
-| Setup | ? |
-| Procedure | ? |
-| Cleanup | ? |
 
-## 7.4 
-| TC ID | ? |
+## 7.3 GUI.MPL_MOD
+| TC ID | GUI.MPL_MOD |
 | :--- | :--- |
-| Purpose | ? |
+| Purpose | Players play the multiplayer mode by clicking this button. |
 | Requirements | ? |
-| Priority | ? |
-| Estimated Time Needed | ? |
-| Dependency | ? |
-| Setup | ? |
-| Procedure | ? |
-| Cleanup | ? |
+| Priority | M |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.QM_BTN should be passed |
+| Setup | None |
+| Procedure | * [A01] Open the game * [A02] Login the game * [A03] Press Quick Match Button  |
+| Cleanup | Return to the main menu. |
 
-## 7.5 
-| TC ID | ? |
-| :--- | :--- |
-| Purpose | ? |
-| Requirements | ? |
-| Priority | ? |
-| Estimated Time Needed | ? |
-| Dependency | ? |
-| Setup | ? |
-| Procedure | ? |
-| Cleanup | ? |
 
-## 7.6
-| TC ID | ? |
-| :--- | :--- |
-| Purpose | ? |
-| Requirements | ? |
-| Priority | ? |
-| Estimated Time Needed | ? |
-| Dependency | ? |
-| Setup | ? |
-| Procedure | ? |
-| Cleanup | ? |
 
-## 7.7 
-| TC ID | ? |
+## 7.4 GUI.SL_BTN
+| TC ID | GUI.SL_BTN |
 | :--- | :--- |
-| Purpose | ? |
+| Purpose | Players swipe to the left to select the beyblade. |
 | Requirements | ? |
-| Priority | ? |
-| Estimated Time Needed | ? |
-| Dependency | ? |
-| Setup | ? |
-| Procedure | ? |
-| Cleanup | ? |
+| Priority | M |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.MPL_MOD should be passed(Single Player button will be added)|
+| Setup | None |
+| Procedure | * [A01] Open the game * [A02] Login the game * [A03] Press Quick Match Button * [A03] Press Multipler/Single Player Button |
+| Cleanup | Return to the main menu. |
+
+
+## 7.5 GUI.SR_BTN
+| TC ID | GUI.SR_BTN |
+| :--- | :--- |
+| Purpose | Players swipe to the right to select the beyblade. |
+| Requirements | ? |
+| Priority | H |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.MPL_MOD should be passed(Single Player button will be added) |
+| Setup | None |
+| Procedure | * [A01] Open the game * [A02] Login the game * [A03] Press Quick Match Button * [A03] Press Multipler/Single Player Button |
+| Cleanup | Return to the main menu. |
+
+
+
+
+## 7.6 GUI.BCK_BTN
+| TC ID | GUI.BCK_BTN |
+| :--- | :--- |
+| Purpose | Players can go back to the lobby. |
+| Requirements | ? |
+| Priority | M |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.LGN_BTN should be passed. |
+| Setup | None |
+| Procedure | * [A01] Open the game * [A02] Login the game |
+| Cleanup | Return to the main menu. |
+
+
+
+## 7.7 GUI.SLC_BTN
+| TC ID | GUI.SLC_BTN |
+| :--- | :--- |
+| Purpose | Players selects the beyblade in the middle of the screen. |
+| Requirements | ? |
+| Priority | M |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.MPL_MOD should be passed.(Single player will be added) |
+| Setup | None |
+| Procedure | * [A01] Open the game * [A02] Login the game *[A03] Multiplayer/SinglePlayer selected. |
+| Cleanup | Return to the main menu. |
+
+
 
 ## 7.8 
 | TC ID | ? |

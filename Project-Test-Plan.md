@@ -141,6 +141,24 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 
 # ??????????????????????????
 # 6. DETAILED TEST CASES (bütün butonların test case i 6.1 ve 6.2 deki tüm özellikler [joystick ve butonlar])
+
+TC ID | -- 
+-- | -- | -- | -- | 
+Purpose | -- 
+Requirements | --
+
+
+GUI.MPL_MOD | ? | M | Players play the multiplayer mode by clicking this button.
+GUI.SL_BTN | ? | M | Players swipe to the left to select the beyblade.
+GUI.SR_BTN | ? | H |Players swipe to the right to select the beyblade.
+
+
+
+
+
+
+
+
 TC ID | -- |
 Purpose | -- |
 Requirements | -- |

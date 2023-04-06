@@ -146,12 +146,12 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | :--- | :--- |
 | Purpose | ? |
 | Requirements | ? |
-| Purpose | ? |
-| Requirements | ? |
-| Purpose | ? |
-| Requirements | ? |
-| Purpose | ? |
-| Requirements | ? |
+| Priority | ? |
+| Estimated Time Needed | ? |
+| Dependency | ? |
+| Setup | ? |
+| Procedure | ? |
+| Cleanup | ? |
 
 
 

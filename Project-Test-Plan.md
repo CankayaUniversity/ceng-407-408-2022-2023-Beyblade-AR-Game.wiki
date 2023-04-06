@@ -142,16 +142,16 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 # ??????????????????????????
 # 7. DETAILED TEST CASES (bütün butonların test case i 6.1 ve 6.2 deki tüm özellikler [joystick ve butonlar])
 
-## 7.1 
-| TC ID | ? |
+## 7.1 GUI.LGN_BTN
+| TC ID | GUI.LGN_BTN |
 | :--- | :--- |
-| Purpose | ? |
+| Purpose | The button whihc enables the player to enter the game. |
 | Requirements | ? |
-| Priority | ? |
-| Estimated Time Needed | ? |
-| Dependency | ? |
-| Setup | ? |
-| Procedure | ? |
+| Priority | H |
+| Estimated Time Needed | 2 Minutes? |
+| Dependency | None |
+| Setup | None |
+| Procedure | endl; |
 | Cleanup | ? |
 
 

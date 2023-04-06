@@ -151,7 +151,7 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Estimated Time Needed | 2 Minutes? |
 | Dependency | None |
 | Setup | None |
-| Procedure | endl; |
+| Procedure | dd\n asd |
 | Cleanup | ? |
 
 

@@ -14,6 +14,7 @@ You can read all the documentation and follow the preparation process of our pro
 - [CENG 407 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/CENG-407-Project-Report)
 - [CENG 407 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Project-Presentation-(CENG-407))
 - [Project Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Project-Test-Plan)
+- [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/User-Manual)
 
 ## Team Members
 - [Ahmet Faruk İloğlu](https://github.com/Ahmetiloglu) - 201811036

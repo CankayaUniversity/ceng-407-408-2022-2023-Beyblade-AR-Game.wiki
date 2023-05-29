@@ -348,4 +348,32 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Multiplayer/SinglePlayer selected</li><li>[A04] Select Button pressed.</li><li> [A05] Battle Button pressed.</li></ul> |
 | Cleanup | Return to the main menu. |
 
+# 8. Test Plan Results
 
+## Individual Test Results
+
+TC ID | PRIORITY | DATE RUN | RUN BY | RESULT | CASES DESCRIPTION
+-- | -- | -- | -- | -- | -- |
+GUI.LGN_BTN | H | 15.05.2023 | Ayşe ÖZTAN | Pass | The player is taken to the main menu after entering any name and pressing the login button.
+GUI.QM_BTN | M | 15.05.2023 |Ayşe ÖZTAN |Pass |The mode selection menu is accessible to users.
+GUI.MPL_MOD | M | 15.05.2023 |Ayşe ÖZTAN |Pass |Players play the multiplayer mode by clicking this button.
+GUI.SL_BTN | M | 15.05.2023 |Ayşe ÖZTAN |Pass |Players swipe to the left to select the beyblade.
+GUI.SR_BTN | H |15.05.2023 |Ayşe ÖZTAN |Pass |Players swipe to the right to select the beyblade.
+GUI.BCK_BTN | M | 15.05.2023 |Ayşe ÖZTAN |Pass |Players can go back to the lobby.
+GUI.SLC_MOD | M | 15.05.2023 |Ayşe ÖZTAN |Pass |Players selects the beyblade in the middle of the screen.
+GUI.RES_BTN  | M | 15.05.2023 |Ayşe ÖZTAN |Pass |Players can change their beyblade after selecting a beyblade.
+GUI.BTL_BTN  | H |15.05.2023 |Ayşe ÖZTAN |Pass |Players swipe to the right to select the beyblade.
+GUI.QM_BTN | M | 15.05.2023 |Ayşe ÖZTAN |Pass |Players can go back to the lobby.
+GUI.AEM_MOD  | M | 15.05.2023 |Ayşe ÖZTAN |Pass |Players adjust the environment of augmented reality.
+GUI.ASS_SLD | M | 15.05.2023 |Ayşe ÖZTAN |Pass |Players can change the size of battle arena. 
+GUI.PLC_BTN  | M | 15.05.2023 |Ayşe ÖZTAN |Pass |Players can place the battle arena into the real-life space.
+GUI.ADJ_BTN | M | 15.05.2023 |Ayşe ÖZTAN |Pass |Players can go back to the Adjust AR Environment Mode menu.
+GUI.SFG_BTN | M | 15.05.2023 |Ayşe ÖZTAN |Pass |Players can join a random lobby created by Photon.
+
+## Summary of Test Results
+
+Priority | Number of TCs | Executed | Passed 
+-- | -- | -- | --
+High | 3 | 3 | 3
+Medium | 12 | 12 | 12
+Total | 15 | 15 | 15

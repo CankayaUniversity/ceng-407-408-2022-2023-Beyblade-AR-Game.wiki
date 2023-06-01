@@ -159,7 +159,9 @@ Post Condition: The player logs in and out of game.
 
 
 ### Login and Register Game Use Case
+
 ![resim](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/79843895/b5a1b23b-fa03-40a9-a2ff-ee8f30ea22d3)
+
 **Brief Description:** This use case shows register and login to the system. The player has to write his/her nickname and then login to the system.
 
 **Initial Step by Step Description:**
@@ -192,7 +194,6 @@ Post Condition: The player registers and logs in the game.
 
 ### Single Mode Use Case
 ![resim](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/79843895/a62d163e-40fd-4d87-842b-af9df38a7e72)
-
 
 **Brief Description:** This use case shows single player and multiplayer game mode. In this game mode, the player who has downloaded and registered the game enters and starts the game. After started the game, the player can choose game skills. After the game is completed, the winner is given to the screen. The player can quit or continue with a new game again.
 

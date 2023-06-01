@@ -64,9 +64,9 @@ The project was to be developed using Scrum, an agile software development metho
 
 |Sprint 1|Sprint 2|Sprint 3|
 |---|---|---|
-|1. Getting Beyblade Models| 1. Creating Multiplayer Environment | 1. GUI Design |
-|1.1 Arena Model Adjustment|  1.1 Importing Photon Unity Networking Tool for Multiplayer | 1.1 Progress Bar |
-|1.2 Beyblade Models' Adjustment| 1.2 Testing of Photon Servers (Without Any Script Changes) | 1.2 Options Panel |
+|1. Getting Beyblade Models | 1. Creating Multiplayer Environment | 1. GUI Design |
+|2. Arena Model Adjustment |  1.1 Importing Photon Unity Networking Tool for Multiplayer | 1.1 Progress Bar |
+|2.1 Beyblade Models' Adjustment | 1.2 Testing of Photon Servers (Without Any Script Changes) | 1.2 Options Panel |
 |2. Creating Scenario| 2. Networking Scripting | 1.3 Login Panel / Main Page |
 |3. Scripting of Beyblade Movement| 3. UI Design of Matchmaking | 2. Creating Scenes |
 |4. Testing of Beyblade Movement| 4. Testing of Multiplayer Environment and Photon Servers (With Script Changes) | 3. Testing |
@@ -74,12 +74,12 @@ The project was to be developed using Scrum, an agile software development metho
 
 |Sprint 4|Sprint 5|
 |---|---|---|
-|1. AI| 1.Skill |
-|1.1 Arena Model Adjustment|  1.1 Importing Photon Unity Networking Tool for Multiplayer | 
-|1.2 Beyblade Models' Adjustment| 1.2 Testing of Photon Servers (Without Any Script Changes) |
-|2. Creating Scenario| 2. Networking Scripting |
-|3. Scripting of Beyblade Movement| 3. UI Design of Matchmaking | 
-|4. Testing of Beyblade Movement| 4. Testing of Multiplayer Environment and Photon Servers (With Script Changes) |
+|1. Examination of Sample AR Projects | 1. Project General Optimization |
+|2. Creating the AR and AI Infrastructure|  2. Brainstorm and Sketchingh of Designs of the Skills | 
+|2.1 Coding and Implementation for AI | 2.1 Skills Integration |
+|2.2 Optimizing AR Techs| 2.2 Skills Optimization |
+|3. Coding, Implementation, and Optimization of AI| 2.3 Testing of the Skills | 
+|4. Testing the AR and AI model in its final form | 4. Testing of the Entire Project |
 
 
 ## User Characteristic

@@ -239,8 +239,7 @@ Post Condition: The player plays the game.
 * A7- The player can continue with ‘Start Game’ button.
 
 ### Multiplayer Mode Use Case
-
-**Initial Step by Step Description:**
+![resim](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/79843895/b449bbaf-48f1-4e2a-8b23-fabbf3630ba4)
 
 Use Case Name : Multi Player Mode
 

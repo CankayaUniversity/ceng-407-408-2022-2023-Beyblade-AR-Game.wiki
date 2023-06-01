@@ -191,7 +191,7 @@ Post Condition: The player registers and logs in the game.
 * A1- If the player did not download the game, he/she must download it first.
 
 ### Single Mode Use Case
-![image](https://user-images.githubusercontent.com/79843895/207248781-621e16cc-5f74-4976-b3f8-e49926ff354f.png)
+![resim](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/79843895/18b0dbf5-6717-4d70-979a-a52306a84638)
 
 
 **Brief Description:** This use case shows single player and multiplayer game mode. In this game mode, the player who has downloaded and registered the game enters and starts the game. After started the game, the player can choose game skills. After the game is completed, the winner is given to the screen. The player can quit or continue with a new game again.

@@ -184,29 +184,17 @@ Post Condition: The player registers and logs in the game.
 
 1-The player clicks on the game downloaded from Appstore or Google Play via the main menu. (A1)
 
-2-The player fills in the blank settings to enter his/her own information and create password. (A2)
-
-3-After system admin authenticates the account, player can login to the game with e-mail address and password. (A3)
-
-4-The system automatically saves account and make account stayed in.(A4)
+2-The system automatically enters account and make account stayed in.
 
 **Alternative Flow Description**
 
 * A1- If the player did not download the game, he/she must download it first.
 
-* A2- If player enters his/her wrong email address, the system asks for valid e-mail address again.
-
-* A3.1- If player enters wrong information ,the system asks again for information.
-
-* A3.2- If player forgets password ,clicks ‘Forget Password’ button.
-
-* A4- If the player wants change his/her login information or log out, can change it from options ‘Account Settings’.
-
 ### Game Playing Use Case
 ![image](https://user-images.githubusercontent.com/79843895/207248781-621e16cc-5f74-4976-b3f8-e49926ff354f.png)
 
 
-**Brief Description:** This use case shows single player and multiplayer game mode. In this game mode, the player who has downloaded and registered the game enters and starts the game. Before starting the game, he/she chooses 'noob' and 'pro' game difficulty modes. After started the game, the player can choose game skills. Also, the player can view game score. After the game is completed, the winner is given to the screen. The player can log out or continue with a new game again.
+**Brief Description:** This use case shows single player and multiplayer game mode. In this game mode, the player who has downloaded and registered the game enters and starts the game. After started the game, the player can choose game skills. After the game is completed, the winner is given to the screen. The player can quit or continue with a new game again.
 
 
 **Initial Step by Step Description:**
@@ -219,7 +207,7 @@ Actors: Players, AI
 
 Overview: This use case captures a player of the system enters and plays the game.
 
-Related Use Cases: Select Difficulty, Select Skills
+Related Use Cases: Select Skills
 
 Typical Flow Description:
 
@@ -233,28 +221,24 @@ Post Condition: The player plays the game.
 
 2-The player clicks the ‘Play Game’ button. (A2)
 
-3-The player selects ‘Single Player Mode’.
-
-3-The player selects game difficulty level. (A3)
+3-The player selects ‘Offline Match’.
 
 4-The player selects the Beyblade according to his/her needs.
 
-5-The player starts the game with ‘ Throwing Beyblade’.
+5-The player starts the game with ‘Search For Games’.(A5)
 
-6-While player is playing the game, he/she can select the skills which needed in game. (A4)
+6-While player is playing the game, he/she can select the skills which needed in game. (A3)
 
-7-After the round has finished, the system shows winner via ‘Scoreboard’.(A5)
+7-After the round has finished, the system shows winner.
 
-8- Player clicks the ‘Exit‘ button. (A6)
+8- Player clicks the ‘Exit‘ button. (A4)
 
 **Alternative Flow Description**
 * A1- If the player did not download the game, he/she must download it first.
 * A2- The player clicks on exit button directly.
-* A3.1- The player selects the level as “Noob” for easier game.
-* A3.2- The player selects the level as “Pro” for harder game.
-* A4- The player prefers not to use any skills.
-* A5- The player exits before round has finished from ‘Options’ menu.
-* A6- The player can continue with ‘Start Game’ button.
+* A3- The player prefers not to use any skills.
+* A5- The player exits before round has finished from ‘Quit Match’ menu.
+* A4- The player can continue with ‘Start Game’ button.
 
 ### Multiplayer Mode Use Case
 
@@ -280,80 +264,30 @@ Post Condition: The player plays the game.
 
 1-The player clicks on the game downloaded from Appstore or Google Play via the main menu. (A1)
 
-2-The player clicks the ‘Play Game’ button. (A2)
+2-The player clicks the ‘Enter Game’ button. (A2)
 
-3-The player selects ‘Multiplayer Mode’.
+3-The player selects ‘Online Match’.
 
-3-The player selects the room.(A3)
+4-The player clicks “Search for Games” button.(A4)
 
-4-The player clicks “I am ready to play” button.(A4)
+5-The player selects the Beyblade.
 
-5-In the playroom, the screen that allows users to send messages to each other appears.(A5)
+6-While player playing the game, he/she can select the skills which needed. (A6)
 
-6-The player selects the Beyblade.
+7-After the round has finished, the system shows winner. (A7)
 
-7-The player throws the Beyblade.
-
-8-While player playing the game, he/she can select the skills which needed. (A6)
-
-9-After the round has finished, the system shows winner. (A7)
-
-10-The player clicks the ’Exit Room’ button. (A8)
+8-The player clicks the ’Quit Match’ button. (A8)
 
 **Alternative Flow Description**
 
 * A1- If the player did not download the game, he/she must download it first.
 
-* A2- The player clicks on exit button directly.
-
-* A3- If the player do not want to select room, system assign room for user.
-
-* A4- The player press “Back” button to not to play.
-
-* A5- Players prefer not to use chat feature.
+* A2- The player clicks on quit button directly.
 
 * A6- The player prefer not to use any skills.
 
-* A7- The player exits before round has finished from ‘Options’ menu.
+* A7- The player exits before round has finished from ‘Quit’ button.
 
-* A8- The players continues with ‘Start Game’ button.
-
-
-
-### Select Level Use Case
-![image](https://user-images.githubusercontent.com/79843895/205494996-2cf47751-27ac-46dd-bfba-5a0ecc60e47b.png)
-
-**Brief Description:** This use case shows selecting level of game difficulty. In this game mode, the player who has entered the game, can select game level according to his/her ability or what they want.
-
-**Initial Step by Step Description:**
-
-Use Case Name : Select Level 
-
-Use Case Number : UC 5
-
-Actors: Players, AI
-
-Overview: This use case captures a player of the system chooses the difficulty of game.
-
-Related Use Cases: Single Mode Player, Multiplayer Mode
-
-Typical Flow Description:
-
-Pre-Condition: The player must be entered the ‘Single Player Mode’.
-
-Post Condition: The player selects the level of the game.
-
-**Main Flow**
-
-1-The player selects game difficulty level. (A1)
-
-2-The player completes selecting level of the game difficulty.
-
-**Alternative Flow Description**
-
-* A1.1- The player selects the level as “Noob” for easier game.
-
-* A1.2- The player selects the level as “Pro” for harder game.
 
 ### Select Skills Use Case
 
@@ -368,8 +302,6 @@ Use Case Name : Select Skills
 Use Case Number : UC 6
 
 Actors: Players, AI
-
-Overview: This use case captures a player of the system chooses the difficulty of game.
 
 Related Use Cases: Single Mode Player, Multiplayer Mode
 
@@ -391,66 +323,6 @@ Post Condition: The player selects the skills to use in the game.
 * A1.3- The player selects the level as “Retarder” for decreasing the speed of enemy Beyblade.
 
 * A1.4- The player selects the level as “Heal” for increasing Beyblade’s health.
-
-
-### Option Use Case
-![image](https://user-images.githubusercontent.com/79843895/205495592-a1bd4c7c-6e2b-4991-a45e-5eb76876d03c.png)
-
-**Brief Description:** This use case shows option menu  diagram. When players entered the game or staying in game lobby, he/she can display the options menu. The player can execute functions of  continue, audio settings, graphic settings, account settings or return back to main menu and exit game according to their needs.
-
-**Initial Step by Step Description:**
-
-Use Case Name : Option
-
-Use Case Number : UC 7
-
-Actors: Players
-
-Overview: This use case captures a player of the system changes the game settings.
-
-Related Use Cases: 
-
-Typical Flow Description:
-
-Pre-Condition: The player should have smart phone and download the game.
-
-Post Condition: The player changes the settings.
-
-**Main Flow**
-
-1-The player clicks on the game downloaded from Appstore or Google Play via the main menu. (A1)
-
-2-The player clicks the ‘Options’ button. 
-
-3-The player chooses to continue to exit options menu.
-
-4-The player clicks ‘Audio Settings’ to adjust the game volume and increase or decrease the game volume. (A2)
-
-5-The player clicks ‘Account Settings’ to log out or change login information.
-
-6- The player clicks ‘Graphic Settings’ to adjust the graphic settings and set higher or lower resolution. (A3)
-
-7- The player clicks ‘Return to Main Menu‘ exit from game and go back to main menu.
-
-8-The player exits the game.(A4)
-
-**Alternative Flow Description**
-
-* A1- If the player did not download the game, he/she must download it first.
-
-* A2.1- The player increases volume of the game by selecting “+” button.
-
-* A2.2- The player decreases volume of the game by selecting “-” button.
-
-* A2.3- The player chooses to do not make any change and press ‘ Back’ button and go back.
-
-* A3.1- The player selects resolution of the game as “Higher”.
-
-* A3.2- The player selects resolution of the game as “Lower”.
-
-* A3.3- The player chooses to do not make any change and press ‘ Back’ button and go back.
-
-* A4- The player continues with ‘Start Game’ button.
 
 ## Performance Requirement
 

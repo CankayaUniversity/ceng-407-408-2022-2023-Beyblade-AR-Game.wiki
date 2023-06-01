@@ -73,7 +73,7 @@ The project was to be developed using Scrum, an agile software development metho
 
 
 |Sprint 4|Sprint 5|
-|---|---|---|
+|---|---|
 |1. Examination of Sample AR Projects | 1. Project General Optimization |
 |2. Creating the AR and AI Infrastructure|  2. Brainstorm and Sketchingh of Designs of the Skills | 
 |2.1 Coding and Implementation for AI | 2.1 Skills Integration |

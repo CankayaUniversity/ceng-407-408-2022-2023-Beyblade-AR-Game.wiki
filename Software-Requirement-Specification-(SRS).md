@@ -124,6 +124,7 @@ The application will communicate with the server via HTTP protocol over internet
 ![image](https://user-images.githubusercontent.com/79843895/205492609-6451df99-dc3c-4245-b523-0a1e1174d830.png)
 
 **Brief Description:** This use case shows the game entry and exit use case. If the player downloads the game to his/her phone from the Appstore or Google Play, he/she can open the game by clicking the game icon on the main menu of the phone. The player may or may not choose to play at his discretion. To leave the game, the player must click on the 'Exit' button.
+
 **Initial Step by Step Description:**
 
 Use Case Name: Start and Exit Game 
@@ -131,7 +132,6 @@ Use Case Name: Start and Exit Game
 Use Case Number: UC 1 
 
 Actors: Players 
-
 
 Typical Flow Description:
 
@@ -160,7 +160,7 @@ Post Condition: The player logs in and out of game.
 
 ### Login and Register Game Use Case
 ![image](https://user-images.githubusercontent.com/79843895/205493307-d99f27b4-1edd-4a9c-9581-376f1f741dd5.png)
-**Brief Description:** This use case shows register and login to the system. The player has to register first and then login into his/her account which will be saved by the system.
+**Brief Description:** This use case shows register and login to the system. The player has to write his/her nickname and then login to the system.
 
 **Initial Step by Step Description:**
 
@@ -190,7 +190,7 @@ Post Condition: The player registers and logs in the game.
 
 * A1- If the player did not download the game, he/she must download it first.
 
-### Game Playing Use Case
+### Single Mode Use Case
 ![image](https://user-images.githubusercontent.com/79843895/207248781-621e16cc-5f74-4976-b3f8-e49926ff354f.png)
 
 
@@ -219,26 +219,24 @@ Post Condition: The player plays the game.
 
 1-The player clicks on the game downloaded from Appstore or Google Play via the main menu. (A1)
 
-2-The player clicks the ‘Play Game’ button. (A2)
+2-The player clicks the ‘Enter Game’ button after writing nickname. (A2)
 
 3-The player selects ‘Offline Match’.
 
 4-The player selects the Beyblade according to his/her needs.
 
-5-The player starts the game with ‘Search For Games’.(A5)
+5-While player is playing the game, he/she can select the skills which needed in game. (A5)
 
-6-While player is playing the game, he/she can select the skills which needed in game. (A3)
+6-After the round has finished, the system shows winner.(A6)
 
-7-After the round has finished, the system shows winner.
-
-8- Player clicks the ‘Exit‘ button. (A4)
+7- Player exit the game. (A7)
 
 **Alternative Flow Description**
 * A1- If the player did not download the game, he/she must download it first.
 * A2- The player clicks on exit button directly.
-* A3- The player prefers not to use any skills.
-* A5- The player exits before round has finished from ‘Quit Match’ menu.
-* A4- The player can continue with ‘Start Game’ button.
+* A5- The player prefers not to use any skills.
+* A6- The player exits before round has finished from ‘Quit Match’ menu.
+* A7- The player can continue with ‘Start Game’ button.
 
 ### Multiplayer Mode Use Case
 
@@ -252,7 +250,7 @@ Actors: Players
 
 Overview: This use case captures a player of the system enters and plays the game with other players.
 
-Related Use Cases: Select Difficulty, Select Skills
+Related Use Cases: Select Skills
 
 Typical Flow Description:
 
@@ -276,7 +274,7 @@ Post Condition: The player plays the game.
 
 7-After the round has finished, the system shows winner. (A7)
 
-8-The player clicks the ’Quit Match’ button. (A8)
+8-The player clicks the 'Quit Match' button. (A8)
 
 **Alternative Flow Description**
 

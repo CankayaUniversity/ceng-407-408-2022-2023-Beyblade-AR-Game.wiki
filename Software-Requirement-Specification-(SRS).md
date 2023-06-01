@@ -159,7 +159,7 @@ Post Condition: The player logs in and out of game.
 
 
 ### Login and Register Game Use Case
-![image](https://user-images.githubusercontent.com/79843895/205493307-d99f27b4-1edd-4a9c-9581-376f1f741dd5.png)
+![resim](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/79843895/b5a1b23b-fa03-40a9-a2ff-ee8f30ea22d3)
 **Brief Description:** This use case shows register and login to the system. The player has to write his/her nickname and then login to the system.
 
 **Initial Step by Step Description:**

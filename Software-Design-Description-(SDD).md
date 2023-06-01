@@ -67,7 +67,8 @@ We are a group of senior students in the computer engineering department that ar
 
 
 ### Class Diagram
-![image](https://user-images.githubusercontent.com/57298922/209473874-957a16c5-e5c8-41dc-9b21-d4a00f618a93.png)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/104914332/65728bc7-ae6d-4b3a-b7fb-fecced1a14bc)
+
 
 ### Sequence Diagram
 ![Sequance Diagram](https://user-images.githubusercontent.com/79864499/210175349-3f553973-a299-4060-8d33-7d9089649de4.jpg)

@@ -71,7 +71,8 @@ We are a group of senior students in the computer engineering department that ar
 
 
 ### Sequence Diagram
-![Sequance Diagram](https://user-images.githubusercontent.com/79864499/210175349-3f553973-a299-4060-8d33-7d9089649de4.jpg)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/104914332/df500762-decd-4bf6-9df0-813d6655f613)
+
 
 
 ## User Interface Design

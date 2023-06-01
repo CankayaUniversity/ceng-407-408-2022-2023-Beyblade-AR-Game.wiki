@@ -54,7 +54,7 @@ This part will clarify of the principal aspect of Beyblade Augmented Reality sys
 Our system includes multiple software subsystems. We also used multiple computer engineering disciplines as we aimed to promote our system as a product. On the other hand, our project includes 4 main computer science concepts: augmented reality algorithms that detect 3D environment, artificial intelligence algorithms, network algorithms and advanced C# game algorithms. We will use the C# programming language for these techniques. Also, there are different tools and IDEs used for the development process. In this section, we have summarized which features are included in the software.
 Our Beyblade AR project is divided into two parts: single player mode and multiplayer mode.
 
-Single player mode is a mode in which the player chooses the opponent's strength from the game difficulty selections and fights against artificial intelligence. Both players (user and AI) can use abilities and apply a strategic path.
+Single player mode is a mode in which the player chooses and fights against artificial intelligence. Both players (user and AI) can use abilities and apply a strategic path.
 
 Multiplayer mode is a mode where people enter a virtual room and play in real time.
 
@@ -72,6 +72,14 @@ The project was to be developed using Scrum, an agile software development metho
 |4. Testing of Beyblade Movement| 4. Testing of Multiplayer Environment and Photon Servers (With Script Changes) | 3. Testing |
 
 
+|Sprint 4|Sprint 5|
+|---|---|---|
+|1. AI| 1.Skill |
+|1.1 Arena Model Adjustment|  1.1 Importing Photon Unity Networking Tool for Multiplayer | 
+|1.2 Beyblade Models' Adjustment| 1.2 Testing of Photon Servers (Without Any Script Changes) |
+|2. Creating Scenario| 2. Networking Scripting |
+|3. Scripting of Beyblade Movement| 3. UI Design of Matchmaking | 
+|4. Testing of Beyblade Movement| 4. Testing of Multiplayer Environment and Photon Servers (With Script Changes) |
 
 
 ## User Characteristic

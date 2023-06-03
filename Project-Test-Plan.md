@@ -206,7 +206,6 @@ MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current mult
 | Dependency | GUI.MPL_MOD should be passed(Single Player button will be added) |
 | Setup | None |
 | Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Press Quick Match Button</li><li>[A04] Press Multipler/Single Player Button  </li></ul> |
-
 | Cleanup | Return to the main menu. |
 
 

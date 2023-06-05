@@ -171,7 +171,7 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | TC ID | GUI.QM_BTN |
 | :--- | :--- |
 | Purpose | Players can go to the mode selection menu. |
-| Requirements | - |
+| Requirements | 6.1.1.1 |
 | Priority | M |
 | Estimated Time Needed | 2 Minutes? |
 | Dependency | GUI.LGN_BTN should be passed |
@@ -184,7 +184,7 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | TC ID | GUI.MPL_MOD |
 | :--- | :--- |
 | Purpose | Players play the multiplayer mode by clicking this button. |
-| Requirements | 6.1.1.1 |
+| Requirements | 6.1.1.2 |
 | Priority | M |
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.QM_BTN should be passed |

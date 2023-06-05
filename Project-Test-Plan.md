@@ -135,6 +135,15 @@ GUI.SFG_BTN| - | M | Players can join a random lobby created by Photon.
 #### 6.2.1.1 Play Beyblade with Joystick (MPL_MOD.JOY)
 The player can play the current multiplayer scene in the battle arena with joystick movements.
 
+#### 6.2.1.2 Speed Up Button (GUI.SPE.BTN)
+User gains a short-term speed to the beyblade by using the speed-up button.
+#### 6.2.1.3 Health Button (GUI.HP.BTN)
+User permanently increases the Beyblade's health by using the health boost button.
+#### 6.2.1.4 Shield Button (GUI.SHD.BTN)
+User gains a temporary shield of the beyblade by using the shield button.
+#### 6.2.1.5 Slow Button (GUI.SLW.BTN)
+User uses the slow button to temporarily slow the opponent's beyblade.
+
 TC ID | REQUIREMENTS | PRIORITY | CASES DESCRIPTION
 -- | -- | -- | -- | 
 MPL_MOD.JOY | - | H | The user can use joystick motions to play the current multiplayer scene in the battle arena.

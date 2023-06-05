@@ -113,21 +113,21 @@ Players can join a random lobby created by Photon.
 ### 6.1.2 GUI Test Cases
 TC ID | REQUIREMENTS | PRIORITY | CASES DESCRIPTION
 -- | -- | -- | -- | 
-GUI.LGN_BTN | ? | H | The player is taken to the main menu after entering any name and pressing the login button.
-GUI.QM_BTN | ? | M | The mode selection menu is accessible to users.
-GUI.MPL_MOD | ? | M | Players play the multiplayer mode by clicking this button.
-GUI.SL_BTN | ? | M | Players swipe to the left to select the beyblade.
-GUI.SR_BTN | ? | H |Players swipe to the right to select the beyblade.
-GUI.BCK_BTN | ? | M | Players can go back to the lobby.
-GUI.SLC_MOD | ? | M | Players selects the beyblade in the middle of the screen.
-GUI.RES_BTN | ? | M | Players can change their beyblade after selecting a beyblade.
-GUI.BTL_BTN | ? | H |Players swipe to the right to select the beyblade.
-GUI.QM_BTN | ? | M | Players can go back to the lobby.
-GUI.AEM_MOD | ? | M | Players adjust the environment of augmented reality.
-GUI.ASS_SLD| ? | M | Players can change the size of battle arena. 
-GUI.PLC_BTN | ? | M | Players can place the battle arena into the real-life space.
-GUI.ADJ_BTN | ? | M | Players can go back to the Adjust AR Environment Mode menu.
-GUI.SFG_BTN| ? | M | Players can join a random lobby created by Photon.
+GUI.LGN_BTN | - | H | The player is taken to the main menu after entering any name and pressing the login button.
+GUI.QM_BTN | - | M | The mode selection menu is accessible to users.
+GUI.MPL_MOD | - | M | Players play the multiplayer mode by clicking this button.
+GUI.SL_BTN | - | M | Players swipe to the left to select the beyblade.
+GUI.SR_BTN | - | H |Players swipe to the right to select the beyblade.
+GUI.BCK_BTN | - | M | Players can go back to the lobby.
+GUI.SLC_MOD | - | M | Players selects the beyblade in the middle of the screen.
+GUI.RES_BTN | - | M | Players can change their beyblade after selecting a beyblade.
+GUI.BTL_BTN | - | H |Players swipe to the right to select the beyblade.
+GUI.QM_BTN | - | M | Players can go back to the lobby.
+GUI.AEM_MOD | - | M | Players adjust the environment of augmented reality.
+GUI.ASS_SLD| - | M | Players can change the size of battle arena. 
+GUI.PLC_BTN | - | M | Players can place the battle arena into the real-life space.
+GUI.ADJ_BTN | - | M | Players can go back to the Adjust AR Environment Mode menu.
+GUI.SFG_BTN| - | M | Players can join a random lobby created by Photon.
 ## 6.2 Multiplayer (MPL)
 
 ### 6.2.1  Subfeatures to be tested

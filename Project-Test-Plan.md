@@ -137,10 +137,12 @@ The player can play the current multiplayer scene in the battle arena with joyst
 
 TC ID | REQUIREMENTS | PRIORITY | CASES DESCRIPTION
 -- | -- | -- | -- | 
-MPL_MOD.JOY | ? | H | The user can use joystick motions to play the current multiplayer scene in the battle arena.
+MPL_MOD.JOY | - | H | The user can use joystick motions to play the current multiplayer scene in the battle arena.
+GUI.SPE.BTN | - | L | User gains a short-term speed to the beyblade by using the speed-up button.
+GUI.HP.BTN | - | L | User permanently increases the Beyblade's health by using the health boost button.
+GUI.SHD.BTN | - | L | User gains a temporary shield of the beyblade by using the shield button.
+GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent's beyblade.
 
-
-# ??????????????????????????
 # 7. DETAILED TEST CASES (bütün butonların test case i 6.1 ve 6.2 deki tüm özellikler [joystick ve butonlar])
 
 ## 7.1 GUI.LGN_BTN

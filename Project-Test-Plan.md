@@ -171,7 +171,7 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | TC ID | GUI.QM_BTN |
 | :--- | :--- |
 | Purpose | Players can go to the mode selection menu. |
-| Requirements | ? |
+| Requirements | - |
 | Priority | M |
 | Estimated Time Needed | 2 Minutes? |
 | Dependency | GUI.LGN_BTN should be passed |
@@ -184,7 +184,7 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | TC ID | GUI.MPL_MOD |
 | :--- | :--- |
 | Purpose | Players play the multiplayer mode by clicking this button. |
-| Requirements | ? |
+| Requirements | 6.1.1.1 |
 | Priority | M |
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.QM_BTN should be passed |
@@ -198,7 +198,7 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | TC ID | GUI.SL_BTN |
 | :--- | :--- |
 | Purpose | Players swipe to the left to select the beyblade. |
-| Requirements | ? |
+| Requirements | 6.1.1.3 |
 | Priority | M |
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.MPL_MOD should be passed(Single Player button will be added)|
@@ -211,7 +211,7 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | TC ID | GUI.SR_BTN |
 | :--- | :--- |
 | Purpose | Players swipe to the right to select the beyblade. |
-| Requirements | ? |
+| Requirements | 6.1.1.3 |
 | Priority | H |
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.MPL_MOD should be passed(Single Player button will be added) |
@@ -226,7 +226,7 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | TC ID | GUI.BCK_BTN |
 | :--- | :--- |
 | Purpose | Players can go back to the lobby. |
-| Requirements | ? |
+| Requirements | 6.1.1.2 |
 | Priority | M |
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.LGN_BTN should be passed. |
@@ -240,7 +240,7 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | TC ID | GUI.SLC_BTN |
 | :--- | :--- |
 | Purpose | Players selects the beyblade in the middle of the screen. |
-| Requirements | ? |
+| Requirements | 6.1.1.3 |
 | Priority | M |
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.MPL_MOD should be passed.(Single player will be added) |
@@ -254,7 +254,7 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | TC ID | GUI.RES_BTN |
 | :--- | :--- |
 | Purpose | Players can change their beyblade after selecting a beyblade. |
-| Requirements | ? |
+| Requirements | 6.1.1.7 |
 | Priority | M |
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.SLC_BTN should be passed. |
@@ -268,7 +268,7 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | TC ID | GUI.BTL_BTN |
 | :--- | :--- |
 | Purpose | Players enters beyblade arena environment. |
-| Requirements | ? |
+| Requirements | 6.1.1.7 |
 | Priority | M |
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.SLC_BTN should be passed. |
@@ -282,7 +282,7 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | TC ID | GUI.QM_BTN |
 | :--- | :--- |
 | Purpose | Players can go back to the lobby. |
-| Requirements | ? |
+| Requirements | 6.1.1.9 |
 | Priority | M |
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.BTL_BTN should be passed. |
@@ -295,7 +295,7 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | TC ID | GUI.AEM_MOD |
 | :--- | :--- |
 | Purpose | Players adjust the environment of augmented reality. |
-| Requirements | ? |
+| Requirements | 6.1.1.9 |
 | Priority | M |
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.BTL_BTN should be passed. |
@@ -308,7 +308,7 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | TC ID | GUI.ASS_SLD |
 | :--- | :--- |
 | Purpose | Players can change the size of battle arena. |
-| Requirements | ? |
+| Requirements | 6.1.1.9 |
 | Priority | M |
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.BTL_BTN should be passed. |
@@ -323,7 +323,7 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | TC ID | GUI.PLC_BTN |
 | :--- | :--- |
 | Purpose | Players can place the battle arena into the real-life space. |
-| Requirements | ? |
+| Requirements | 6.1.1.11 |
 | Priority | M |
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.BTL_BTN should be passed. |
@@ -337,7 +337,7 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | TC ID | GUI.ADJ_BTN |
 | :--- | :--- |
 | Purpose | Players can go back to the Adjust AR Environment Mode menu.|
-| Requirements | ? |
+| Requirements | 6.1.1.11 |
 | Priority | M |
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.AEM_BTN should be passed. |
@@ -350,7 +350,7 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | TC ID | GUI.SFG_BTN |
 | :--- | :--- |
 | Purpose | Players can join a random lobby created by Photon.|
-| Requirements | ? |
+| Requirements | 6.1.1.14  |
 | Priority | M |
 | Estimated Time Needed | 2 Minutes |
 | Dependency | GUI.BTL_BTN should be passed. |

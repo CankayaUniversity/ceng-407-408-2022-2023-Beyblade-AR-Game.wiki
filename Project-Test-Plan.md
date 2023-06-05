@@ -370,6 +370,10 @@ GUI.ASS_SLD | M | 15.05.2023 |Ayşe ÖZTAN |Pass |Players can change the size of
 GUI.PLC_BTN  | M | 15.05.2023 |Ayşe ÖZTAN |Pass |Players can place the battle arena into the real-life space.
 GUI.ADJ_BTN | M | 15.05.2023 |Ayşe ÖZTAN |Pass |Players can go back to the Adjust AR Environment Mode menu.
 GUI.SFG_BTN | M | 15.05.2023 |Ayşe ÖZTAN |Pass |Players can join a random lobby created by Photon.
+GUI.SPE.BTN | L | 15.05.2023 |Ayşe ÖZTAN |Pass |User gains a short-term speed to the beyblade by using the speed-up button.
+GUI.HP.BTN | L | 15.05.2023 |Ayşe ÖZTAN |Pass |User permanently increases the Beyblade's health by using the health boost button.
+GUI.SHD.BTN | L | 15.05.2023 |Ayşe ÖZTAN |Pass |User gains a temporary shield of the beyblade by using the shield button.
+GUI.SLW.BTN | L | 15.05.2023 |Ayşe ÖZTAN |Pass |User uses the slow button to temporarily slow the opponent's beyblade.
 
 ## Summary of Test Results
 
@@ -377,4 +381,5 @@ Priority | Number of TCs | Executed | Passed
 -- | -- | -- | --
 High | 3 | 3 | 3
 Medium | 12 | 12 | 12
-Total | 15 | 15 | 15
+Low | 4 | 4 | 4
+Total | 19 | 19 | 19

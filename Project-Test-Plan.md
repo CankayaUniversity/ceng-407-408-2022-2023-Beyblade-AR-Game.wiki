@@ -358,6 +358,54 @@ GUI.SLW.BTN | - | L | User uses the slow button to temporarily slow the opponent
 | Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Multiplayer/SinglePlayer selected</li><li>[A04] Select Button pressed.</li><li> [A05] Battle Button pressed.</li></ul> |
 | Cleanup | Return to the main menu. |
 
+## 7.16 GUI.SPE.BTN
+| TC ID | GUI.SPE.BTN |
+| :--- | :--- |
+| Purpose | User gains a short-term speed to the beyblade by using the speed-up button.|
+| Requirements | 6.1.1.15  |
+| Priority | L |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.SFG_BTN should be passed. |
+| Setup | None |
+| Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Multiplayer/SinglePlayer selected</li><li>[A04] Select Button pressed.</li><li> [A05] Battle Button pressed.</li><li> [A06] Search Game Button pressed.</li></ul> |
+| Cleanup | Return to the main menu. |
+
+## 7.17 GUI.HP.BTN
+| TC ID | GUI.HP.BTN |
+| :--- | :--- |
+| Purpose | User permanently increases the Beyblade's health by using the health boost button.|
+| Requirements | 6.1.1.15  |
+| Priority | L |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.SFG_BTN should be passed. |
+| Setup | None |
+| Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Multiplayer/SinglePlayer selected</li><li>[A04] Select Button pressed.</li><li> [A05] Battle Button pressed.</li><li> [A06] Search Game Button pressed.</li></ul> |
+| Cleanup | Return to the main menu. |
+
+## 7.18 GUI.SHD.BTN
+| TC ID | GUI.SHD.BTN |
+| :--- | :--- |
+| Purpose | User gains a temporary shield of the beyblade by using the shield button.|
+| Requirements | 6.1.1.15  |
+| Priority | L |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.SFG_BTN should be passed. |
+| Setup | None |
+| Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Multiplayer/SinglePlayer selected</li><li>[A04] Select Button pressed.</li><li> [A05] Battle Button pressed.</li><li> [A06] Search Game Button pressed.</li></ul> |
+| Cleanup | Return to the main menu. |
+
+## 7.19 GUI.SLW.BTN
+| TC ID | GUI.SLW.BTN |
+| :--- | :--- |
+| Purpose | User uses the slow button to temporarily slow the opponent's beyblade.|
+| Requirements | 6.1.1.15  |
+| Priority | L |
+| Estimated Time Needed | 2 Minutes |
+| Dependency | GUI.SFG_BTN should be passed. |
+| Setup | None |
+| Procedure | <ul><li>[A01] Open the game </li><li>[A02] Login the game</li><li>[A03] Multiplayer/SinglePlayer selected</li><li>[A04] Select Button pressed.</li><li> [A05] Battle Button pressed.</li><li> [A06] Search Game Button pressed.</li></ul> |
+| Cleanup | Return to the main menu. |
+
 # 8. Test Plan Results
 
 ## Individual Test Results

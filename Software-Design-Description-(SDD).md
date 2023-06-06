@@ -106,12 +106,6 @@ In order to run single and multiplayer modes in our project, the user must choos
 
 ---
 
-### Singleplayer AI Difficulty Selection
-![image](https://user-images.githubusercontent.com/57298922/209476195-d7ceb886-3b28-4047-b752-f163ab466427.png)
-
-Users choose according to the difficulty level.
-
----
 
 ### Connection Status Page (Multiplayer)
 ![image](https://user-images.githubusercontent.com/57298922/209474351-749ae4c7-9392-4d3a-9d88-9ab38f171d7f.png)
@@ -135,6 +129,28 @@ Users choose from the Beyblades on the screen.
 After the user connects to the server, s/he is automatically directed to one of the rooms.
 
 ---
+
+### Adjustment Page 
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/57298922/b8bf5441-781b-40a7-b58a-3b7d34547fb7)
+
+Users place the arena by making adjustments.
+
+---
+
+### Game Searching Page
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/57298922/42528698-57d2-43c4-a799-6a597969c5e7)
+
+Users enter a random room to play the game with other players.
+
+---
+
+### Gameplay
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/57298922/92123e8a-83c7-4cd0-90bd-651f02e012f1)
+
+This is an image of in-game. User can make their Beyblade move with Joystick.
+
+---
+
 
 ### End of the Game / Results Page
 ![image](https://user-images.githubusercontent.com/57298922/209475342-48312773-3e1b-4129-9602-e968c39e9a59.png)

@@ -57,7 +57,7 @@ We are a group of senior students in the computer engineering department that ar
 ### Technologies Used
 
 - Unity Engine version 2021.3.12. 
-- Jetbrains Rider IDE version 2022.2.3. We use Jetbrains Rider to be able to run our code on our game project.
+- Jetbrains Rider IDE version 2022.2.3. We use JetBrains Rider to be able to run our code on our game project.
 - C#. We use C# programming language for many mechanisms and workflow operations in our system.
 - ARCore / ARKit Framework for implementing Augmented Reality.
 
@@ -72,8 +72,6 @@ We are a group of senior students in the computer engineering department that ar
 
 ### Sequence Diagram
 ![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/104914332/3ec39ae3-90f0-4fbd-bc9b-2210bc08445a)
-
-
 
 
 ## User Interface Design
@@ -94,15 +92,11 @@ In this section, we will state our designs for possible use cases and explain wh
 The user enters the user name specific to the game, if there is no username of the same name in the database, the user enters the room.
 
 ---
-### Lobby Page
-![image](https://user-images.githubusercontent.com/57298922/209474048-d6923d9e-0313-4a0f-aa5b-520f0a26f872.png)
+### Main Menu
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/57298922/407f8c28-2fab-4a22-8bc7-3b6674ccb210)
 
 In order to run single and multiplayer modes in our project, the user must choose which mode BeybladeAR will work in. Therefore, on the main page, we ask the user to choose a mode, single-player or multiplayer. Selecting any of these options will change the screen to one of the following screens.
 
----
-
-### Mode Selection
-![image](https://user-images.githubusercontent.com/57298922/209475575-9c8b2c9f-78d2-44d4-a149-8ff3abc97e13.png)
 
 ---
 
@@ -117,16 +111,16 @@ After the user selects the multiplayer mode and enters the user name, they are d
 ---
 
 ### Beyblade Selection
-![image](https://user-images.githubusercontent.com/57298922/209653405-4c5a5242-ec58-43e2-8c46-91af9235745b.png)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/57298922/8381bdc0-aab5-4341-8ca3-627df85fdf2f)
+
+*Defender*
+
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/57298922/30b6f648-cf8f-4419-9c21-5fa1cfbcae30)
+
+*Attacker*
+
 
 Users choose from the Beyblades on the screen.
-
----
-
-### Joining Rooms (Multiplayer)
-![image](https://user-images.githubusercontent.com/57298922/209475042-10d419c7-81d9-4be1-b7b4-2f65422c88b3.png)
-
-After the user connects to the server, s/he is automatically directed to one of the rooms.
 
 ---
 
@@ -135,27 +129,22 @@ After the user connects to the server, s/he is automatically directed to one of 
 
 Users place the arena by making adjustments.
 
----
-
-### Game Searching Page
-![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/57298922/42528698-57d2-43c4-a799-6a597969c5e7)
-
-Users enter a random room to play the game with other players.
 
 ---
 
-### Gameplay
-![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/57298922/92123e8a-83c7-4cd0-90bd-651f02e012f1)
+### Joining Rooms (Multiplayer)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/57298922/525b7065-be42-47c6-b385-45affec59409)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/57298922/c6413b18-acf7-4aac-9c74-e4770fb039ab)
 
-This is an image of in-game. User can make their Beyblade move with Joystick.
+
+After the user connects to the server, s/he is automatically directed to one of the rooms.
 
 ---
 
+### AI and Skills (Singleplayer)
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/57298922/c4b7cc88-954f-460c-996e-e6898c972c7d)
 
-### End of the Game / Results Page
-![image](https://user-images.githubusercontent.com/57298922/209475342-48312773-3e1b-4129-9602-e968c39e9a59.png)
-
-Screen showing in-game score data and a replay button when the player or players' game is over
+If the user chooses the single-player mode, she can play against the artificial intelligence and use the skills s/he wants.
 
 ---
 

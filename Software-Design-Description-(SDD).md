@@ -146,6 +146,11 @@ After the user connects to the server, s/he is automatically directed to one of 
 
 If the user chooses the single-player mode, she can play against the artificial intelligence and use the skills s/he wants.
 
+### Respawn Screen 
+![image](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/assets/57298922/103850d5-d0e9-48d3-94e8-2e637e12e79b)
+
+Shows the current score status and respawning info.
+
 ---
 
 

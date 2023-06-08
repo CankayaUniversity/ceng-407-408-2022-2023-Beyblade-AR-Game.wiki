@@ -11,7 +11,7 @@ You can read all the documentation and follow the preparation process of our pro
 - [CENG 407 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Project-Presentation-(CENG-407))
 - [CENG 408 Project Work Plan](https://docs.google.com/spreadsheets/d/1Xv7CkORQs3WG1u0xGH9YpMexhr78OZDk9vQ_9pEeGxI/edit#gid=0)
 - [CENG 408 Project Report](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/blob/main/Team6_ceng408_report.pdf)
-- [CENG 408 Project Presentation](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/blob/main/BEIBUREDO%20GAME%20CENG%20408%20PRESENTATION.pptx)
+- [CENG 408 Project Presentation] ???
 - [Literature Review (**LR**)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Literature-Review-(LR))
 - [Software Requirements Specification (**SRS**)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Software-Requirement-Specification-(SRS))
 - [Project Web Page](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Project-Web-Page)
@@ -19,6 +19,7 @@ You can read all the documentation and follow the preparation process of our pro
 - [Project Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Project-Test-Plan)
 - [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/User-Manual)
 - [Project Demo - Full Game Walkthrough](https://www.youtube.com/watch?v=qsLgflWy6V0)
+- [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/blob/main/Project-Poster.pdf)
 
 
 

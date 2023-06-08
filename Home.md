@@ -18,6 +18,7 @@ You can read all the documentation and follow the preparation process of our pro
 - [Software Design Description (**SDD**)](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Software-Design-Description-(SDD))
 - [Project Test Plan](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/Project-Test-Plan)
 - [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2022-2023-Beyblade-AR-Game/wiki/User-Manual)
+- [Project Demo - Full Game Walkthrough](https://www.youtube.com/watch?v=qsLgflWy6V0)
 
 
 
